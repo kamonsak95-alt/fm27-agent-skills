@@ -28,6 +28,7 @@ Design high-xG attacking set-piece routines and counter-proof defending setups t
   - **Stay Back (Mandatory Rest Defence)**: **2–3 fastest defenders** (`Pace`/`Acceleration`).
 - **Dynamic Role Category Check**: FM27 auto-re-ranks *Aerial Threat* / *Box Threat* / *Recovery Defender* / *Creators* after substitutions — always verify designated takers weren't auto-swapped to weak kickers.
 - **Long Throw-Ins**: With `Long Flat Throw` trait + high `Long Throws`/`Strength`, treat attacking-third throw-ins like short corners (crowd 6-yard box, keep 2 fast defenders back).
+- **Training & Pack Import (`STRONGLY SUPPORTED`)**: Routine geometry matters far more than heavy weekly set-piece training (1 session/cycle suffices for familiarity); custom set-piece packs drop into `Documents\Sports Interactive\Football Manager 27\set pieces\`.
 
 ### Defending Corners (Hybrid Zonal + Man)
 - **Zonal 6-Yard Box (3 players)**: Top 3 `Jumping Reach` + `Positioning` players across near-post, central, and far-post 6-yard zones.

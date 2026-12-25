@@ -34,7 +34,7 @@ Build, style, and troubleshoot Football Manager 27 (`27.2.1`) skins and UI modif
 4. **Verify via Unity `Player.log` & Cache Clear**:
    - Inspect `%USERPROFILE%\AppData\LocalLow\Sports Interactive\Football Manager 27\Player.log` (or run `py tools/mod-health-auditor\audit_fm27_logs.py`).
    - Clear `%LOCALAPPDATA%\Sports Interactive\Football Manager 27\Caches\` and `LocalLow\...\Caching\` after skin changes.
-   - Test at 1080p (100%), 1440p (100%/125%), and 4K (150%).
+   - Test at 1080p (100%), 1440p (100%/125%), and 4K (150%). For `27.2.x` default-skin eyestrain/contrast issues, prioritize dark plain-USS themes; for long-session UI sluggishness (cached scouting/transfer RAM retention), advise restarting FM27 every few hours.
 
 ## Quality Checks
 - Zero legacy FM24 `panels/*.xml` skin instructions given for FM27.

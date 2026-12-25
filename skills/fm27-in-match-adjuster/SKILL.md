@@ -22,7 +22,9 @@ Deliver fast, single-variable live matchday adjustments for FM27 (`27.2.1`) with
 | **Conceding Counters Down One Flank** | Switch exposed flank's FB to `Holding Full-Back` (OOP) and assign same-side DM/CM to `Wide Covering` (OOP). | Fixes broken Pressing–Covering flank balance without changing formation. |
 
 ## Rules
-- Change **1–2 levers at a time** — never overhaul the whole formation mid-match (tanks `Tactical Understanding` `50%` match weight).
+- Change **1–2 levers at a time** — never overhaul the whole formation mid-match (tanks `Tactical Understanding` `50%` match weight). Use FM27's live **Tactical Tweaks** & **Box Attacking Instructions** for quick touchline shifts.
+- **Medical Sub Guardrail (`STRONGLY SUPPORTED`)**: Pull pressing players dropping below `70%` condition after 60'; ramp major-injury returnees via `15–30'` sub cameos over 2–3 weeks (never 90' at 75% sharpness).
+- **Context-Matched Team Talks (`STRONGLY SUPPORTED`)**: Heavy favorites → assertive ("Expect a win"); underdogs → "No pressure" / "Express yourselves"; half-time trailing despite strong xG → calm/focused or individual targets (never thrash the whole XI).
 - Never use FM24 legacy duties (`Support`/`Attack`/`Defend`).
 
 ## Output Format
@@ -33,3 +35,5 @@ Deliver fast, single-variable live matchday adjustments for FM27 (`27.2.1`) with
 ## Reference
 - `references/tactics\opposition-counterplay-and-set-pieces.md`
 - `references/match-engine\fm27-match-engine-architecture.md`
+- `references/game-mechanics\media-team-talks-morale.md`
+- `references/game-mechanics\medical-injuries-sports-science.md`

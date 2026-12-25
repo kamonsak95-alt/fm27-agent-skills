@@ -27,6 +27,8 @@ Pinpoint the exact root cause of an FM27 (`27.2.1`, Unity `6000.3.18f1-custom2`)
 | `No Theme Style Sheet set to PanelSettings` (4 warnings, 0 exceptions) | **Normal vanilla FM27 `27.2.1` startup behavior** (`VERIFIED`) | Ignore — not a crash cause. |
 | `[Error :Il2CppInterop]` / startup crash after Steam patch | Stale `BepInEx\interop\` or patch-broken Harmony plugin | Delete `BepInEx\interop\` to regenerate; test vanilla boot via `enabled=false` in `doorstop_config.ini`; binary-search `BepInEx\plugins\`. |
 | Pre-match lineup intro stutter (45–50 FPS, smooth in match) | Normal CPU draw-call spike from `RealFaces` + `FMKitSwitcher` injecting 25 models + crowd/weather | Lower Crowd/Shadows quality 1 notch in Preferences; not a crash/file bug. |
+| Windows startup `Access Violation` crash (`27.2.x` community workaround) | Hypervisor/VBS conflict on Windows | Admin CMD: `bcdedit /set hypervisorlaunchtype off` & `bcdedit /set vsmlaunchtype off` → restart PC + clear AppData caches + Steam Verify. |
+| Pre-Match **Player Warm-Up** infinite hang / macOS **Leave Match** crash | Known `27.2.x` engine transition bug or outdated skin/mod | Isolate outdated skins/mods, verify files, or bypass locked fixture via **Instant Result / Holiday**; restart FM27 every few hours to clear long-session UI RAM retention. |
 
 ## Safety Rule
 - Always verify `fm.exe` is closed and back up modified files via `fm27_mod_guard.py` before fixing live Steam/AppData files.

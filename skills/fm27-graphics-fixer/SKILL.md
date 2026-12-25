@@ -27,6 +27,7 @@ Audit and safely repair FM27 `graphics\` packs (`Documents\Sports Interactive\Fo
 4. **Re-Verify & Clear Cache**:
    - Re-run `validate_config_xml.py` on every edited folder and confirm **`XML parse errors : 0`** and **`Preload warnings : 0`**.
    - Clear `%LOCALAPPDATA%\Sports Interactive\Football Manager 27\Caches\` while `fm.exe` is closed so FM27 reloads the fixed `config.xml`.
+   - **Pre-Match Warm-Up Hang Check (`27.2.x`)**: If FM27 hangs infinitely on the pre-match Warm-Up screen, temporarily move custom skins/outdated graphics packs out of `Documents\...\Football Manager 27\` and clear caches to isolate the culprit.
 
 ## Safety Rule
 - Never edit files inside `Documents\...\graphics\` without user authorization and a verified timestamped backup.

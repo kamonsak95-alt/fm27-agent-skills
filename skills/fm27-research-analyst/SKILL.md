@@ -58,3 +58,7 @@ Conduct evidence-first FM27 technical research, verify claims across independent
 - `references/KNOWLEDGE-GAPS.md`
 - `references/sources\source-registry.md`
 - `references/compatibility\fm27-compatibility-and-versioning.md`
+- `references/game-mechanics\finances-board-ffp-culture.md`
+- `references/game-mechanics\media-team-talks-morale.md`
+- `references/game-mechanics\medical-injuries-sports-science.md`
+- `references/game-mechanics\data-hub-world-meta-and-bugs.md`

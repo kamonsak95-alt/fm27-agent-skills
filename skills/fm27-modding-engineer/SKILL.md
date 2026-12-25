@@ -29,7 +29,8 @@ Develop, validate, debug, and maintain Football Manager 27 (`27.2.1`, Unity `600
    - Game: Unity `6000.3.18f1-custom2` (IL2CPP `GameAssembly.dll`, Addressables `catalog.bin` little-endian uint32 CRC32 via `Force.Crc32` / `SIAssetBundleProvider`).
    - `.fmf` archives: v8 header (`\x02\x01fmf.\x08\x00`, `u64@9` `toc_off`, zstd TOC frame at `toc_off + 18`, payloads from byte `26`, Python `3.14+` `compression.zstd`). SI `.jsb` files inside `.fmf` use nibble-tagged binary JSON (`0xA/0x9/0x8/0x7/0x5/0x4/0x2/0x1/0x0`; `0x7` inline floats `hi=1/2/3` = `0.0/0.5/1.0`). Tactics/strategy binary headers inside `simatch/tactics/`: `styles.xml` `preferred_roles` uses `18` legacy `TPRF_*` IDs (`3..47`, NOT `FM.UI.InPossessionRole`), `.stra` (`\x03\x01rts.`), `.tac` (`\x03\x01cat.`, embeds `.stra` `ETAC` block; full slot offset map stays `UNKNOWN`).
    - Editor 27: Native C++ (`editor.exe` `27.2.1+2536568`). **Advanced Rules conversion is one-way** — always back up the Basic Rules `.fmf` first, run `Rules -> Test Rules` (0 errors), and holiday-test 2–3 seasons.
-   - `editor data\*.fmf` loads in alphanumeric order (use `00.`, `01.`, `02.` prefixes).
+   - `editor data\*.fmf` loads in alphanumeric order (use `00.`, `01.`, `02.` prefixes). Note that `.fmf` gameplay tweaks (e.g., 50% Reduced Injuries, Youth Rating edits) require starting a **new save**.
+   - **Open-Source FM27 Ecosystem (`STRONGLY SUPPORTED`)**: Telemetry (`FMMatchLens`), live memory editors (`FMLibreEditor` / `fm27-live-editor`), save parsers (`fmsave`, `FMSuperScout`, `fmpy27`), and BepInEx QoL plugins (`FM27AutoReadMessages`).
 3. **Run Read-Only Diagnostic Tools**:
    - Backup/snapshot/diff/conflicts: `py tools/mod-tools\fm27_mod_guard.py <snapshot|backup|diff|rollback|conflicts> ...`
    - Logs & load order: `py tools/mod-health-auditor\audit_fm27_logs.py`
