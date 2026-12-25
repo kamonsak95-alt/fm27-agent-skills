@@ -45,15 +45,20 @@ No Theme Style Sheet set to PanelSettings NavigationLayerSettings, UI will not r
 ```text
 Documents/Sports Interactive/Football Manager 27/skins/<SkinName>/
 ├── skin.json          # Skin metadata (name, author, version, entry stylesheet)
-├── main.uss           # Root entry importing modular stylesheets
+├── main.uss           # Root entry importing modular stylesheets in order
 ├── theme.uss          # Color palette CSS/USS custom properties (--color-*)
-├── typography.uss     # Font sizes, weights, line heights
+├── styles/
+│   ├── fm-contracts.uss  # Maps native FM variable names to theme roles
+│   ├── fm-defaults.uss   # Fallback native data defaults
+│   └── *.uss             # Component-specific rules (navigation, panels, inbox, tactics)
 └── custom.uss         # User overrides loaded last
 ```
 
 Key USS styling rules (Unity UI Toolkit):
-- Supports CSS-like selectors (`.class`, `#id`, `TypeName`, `:hover`, `:checked`), Flexbox layout (`flex-direction`, `flex-grow`, `align-items`, `justify-content`), and custom variables (`--var-name`).
+- Supports CSS-like selectors (`.class`, `#id`, `TypeName`, `:hover`, `:active`, `:disabled`, `:checked`), Flexbox layout (`flex-direction`, `flex-grow`, `align-items`, `justify-content`), and custom variables (`--var-name`).
 - Does **NOT** support all browser CSS features (e.g., no CSS Grid, limited pseudo-elements, `-unity-font-definition` instead of standard `font-family`).
+- **Font Atlas Caveat (`VERIFIED`)**: Replacing stock `ui-fonts_assets_production.bundle` with a Latin+Thai SDF atlas (e.g., `FM-Thai-Regular SDF`) drops Greek (`Ελληνικά`) and Cyrillic (`Русский`) glyphs in the language dropdown (causing 2 blank rows between `Türkçe` and `العربية`), while CJK/Arabic retain their separate fallback bundles.
+- **BepInEx IL2CPP UI Hook Safety (`STRONGLY SUPPORTED`)**: Never mutate `VisualElement` trees off the Unity main thread or without IL2CPP null guards (risks native `AccessViolationException`).
 
 ---
 

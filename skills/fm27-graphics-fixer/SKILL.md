@@ -16,7 +16,8 @@ Audit and safely repair FM27 `graphics\` packs (`Documents\Sports Interactive\Fo
    ```powershell
    py tools/graphics-validator\validate_config_xml.py "%USERPROFILE%\Documents\Sports Interactive\Football Manager 27\graphics" --no-image-check
    ```
-   *(Omit `--no-image-check` on a single pack folder to also verify referenced image files.)*
+   *(Use `--no-image-check` for fast full-tree scans of `10,000+` XML files in <60s; omit it on a single pack folder to verify referenced image files. Note: some valid 3D kit packs store textures in alternate subfolders/extensions.)*
+   - **`AddrData` vs `config.xml` Distinction (`VERIFIED`)**: NewGen face packs like **FM27 Photoreal Faces** do NOT use `config.xml` — they patch `fm_Data\StreamingAssets\AddrData\portraits_assets_all.bundle` + `catalog_info.bin` via `INSTALL.bat`. Re-run `INSTALL.bat` after any Steam update/Verify.
 2. **Back Up Before Any Edit**:
    - Copy every target `config.xml` into `./backups/<timestamp>/` and record SHA-256 hashes.
 3. **Fix by Issue Type**:

@@ -23,7 +23,7 @@ Conduct evidence-first FM27 technical research, verify claims across independent
 ## Step-by-Step Workflow
 1. **Session Recovery**: Read `README.md`, `PROGRESS.md`, `RESEARCH-ROADMAP.md`, and `KNOWLEDGE-GAPS.md` before starting new work. Never repeat verified work without a patch change or new evidence.
 2. **Apply Source Priority Hierarchy**:
-   1) Direct local FM27/Editor 27 read-only file & log verification (`VERIFIED`).
+   1) Direct local FM27/Editor 27 read-only file, binary & log verification (`VERIFIED`) — use `py tools/skin-inspector\inspect_fm27_assets.py <fmf-toc|fmf-jsb|catalog|skin>` to decode `.fmf` v8 Zstandard archives and SI `.jsb` nibble-tagged binary JSON directly. For UI/match bundle claims, always verify `Player.log` **after entering a live match/replay** (never menu-only launch).
    2) Official SI / Sega documentation & patch notes (`VERIFIED`).
    3) Multiple independent reliable community/technical sources — SI Forums, FM-Arena, FM Workbench, FM Portugal, SortitoutSI, GitHub repos (`STRONGLY SUPPORTED` / `EXPERIMENTAL`).
    4) Single forum/Reddit post -> **`HYPOTHESIS` at best; NEVER promote directly into a mandatory Rule**.

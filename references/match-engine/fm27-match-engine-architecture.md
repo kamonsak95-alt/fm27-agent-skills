@@ -112,3 +112,7 @@ Decoded read-only from `shared\data\simatch.fmf` and `data\game_simulation\const
 - Mood thresholds: `SUPPORTER_BAD_MOOD_THRESHOLD = 400`, `SUPPORTER_GOOD_MOOD_THRESHOLD = 600`, `SUPPORTER_IMPORTANT_MATCH_THRESHOLD = 1.5`.
 - Crowd kits baseline: `NORMAL_PERCENTAGE_OF_KITS_IN_CROWD = 50` (`+25` derby, `+20` non-derby rivalry, `+10` important/international, `+5` passionate fans; `-20` friendly, `-10` low rep).
 - Surfer flag thresholds: `MINIMUM_STADIUM_SIZE_FOR_SURFER_FLAG = 10000`, `MINIMUM_SUPPORTER_CONFIDENCE_FOR_SURFER_FLAG = 650`.
+
+### D. Match Momentum & Player Ratings Internals (`simatch.fmf`, `VERIFIED`)
+- **`momentum_weightings_data.jsb` (`48` rows, 7 event types)**: `CBE_END_SHOT_GONE_IN` (`10..50`), `CBE_END_SHOT_HIT_WOODWORK` (`5..35`), `CBE_END_SHOT_BLOCKED` (`5..30`), `CBE_END_SHOT_SAVED` (`5..30`), `CBE_END_SHOT_MISSED_TARGET` (`5..20`), `CBE_END_PASS_COMPLETED` (`2..5`), `CBE_TOUCH` (`2..4`). **Diagnostic implication**: Blocked/missed shot spam inflates the visual Momentum Graph (`20–30` pts/shot) without generating high xG — always verify `xG/Shot` before trusting visual momentum.
+- **`player_ratings_data.jsb` (`start_value = 6700` = `6.7`)**: Upside-only underdog multiplier — `Exceed Significant with Win/Draw` = `pos=1200 (+20%), neg=1000`; `Exceed with Win/Draw` = `pos=1100 (+10%), neg=1000`; `Deceed` (favorite loss/draw) = `1000/1000` (no extra negative rating penalty).

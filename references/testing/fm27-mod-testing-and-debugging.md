@@ -26,7 +26,11 @@ Before installing, updating, or testing ANY mod:
 2. **Rollback Plan**:
    - **Tier 1/2/3 (Documents mods)**: Move mod out of `editor data\` / `graphics\` / `skins\` and clear `AppData\Local\Sports Interactive\Football Manager 27\Caches\`.
    - **Tier 4 (BepInEx plugins)**: Move suspect `.dll` out of `BepInEx\plugins\` (or disable `enabled=false` in `doorstop_config.ini` to boot vanilla FM27 instantly without uninstalling BepInEx!).
-   - **Corrupted stock bundles / CRC Mismatch**: Run Steam **Verify integrity of game files** (restores stock `catalog.bin` and `.bundle` files; note this also resets `.lnc` Real Name Fixes).
+   - **Corrupted stock bundles / CRC Mismatch**: Run Steam **Verify integrity of game files** (restores stock `catalog.bin`, `AddrData\catalog_info.bin`, and `.bundle` files). **Mandatory Post-Verify Checklist (`VERIFIED`)**:
+     1. Back up `db\2700\lnc\` **and** note that Steam Verify also re-downloads **14 licensing `.dbc` files** (`brazil_kits.dbc`, `Licensing2.dbc`, `licensing_fm27.dbc`, `fm_27_italy_kits.dbc`, `japan_fake.dbc`, etc.) + `edt\permanent\fake.edt` — restoring 3-letter Brazilian club names unless moved/removed again.
+     2. Clear **all 3 cache folders**: `AppData\Local\...\Caches\`, `AppData\LocalLow\...\Caching\`, **AND `AppData\LocalLow\...\com.unity.addressables\`** (stale `-231113053.bin` causes `CRC Mismatch` + `NewGenPortraitTextureLoader` crash on search!).
+     3. Re-apply any custom `AddrData` bundle mods (e.g., Photoreal Faces `INSTALL.bat`) or font bundles after Verify.
+     4. Enter **at least 1 live match or replay** before trusting `CRC Mismatch : 0` (menu-only launches hide `matchvisualtreeassetpreload.bundle`).
 
 ---
 
