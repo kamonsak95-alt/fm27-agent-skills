@@ -1,0 +1,8 @@
+{
+  "name": "FM27 Research Lab Starter Theme",
+  "version": "0.1.0",
+  "author": "FM27 Research Lab",
+  "fm_version": "27.2.1",
+  "description": "Minimal plain-USS starter skin prototype for Football Manager 27 Unity UI Toolkit (no stock AssetBundle modification).",
+  "entry": "main.uss"
+}

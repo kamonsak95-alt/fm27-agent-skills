@@ -1,0 +1,60 @@
+---
+name: fm27-research-analyst
+description: >-
+  Use when researching Football Manager 27 (FM27) features, verifying community claims,
+  classifying evidence reliability, updating the FM27 Research Lab Knowledge Base,
+  or tracking unresolved gaps across patches.
+---
+
+# FM27 Research Analyst
+
+## Purpose
+Conduct evidence-first FM27 technical research, verify claims across independent sources and local game files, prevent cross-edition contamination, and maintain `<FM27_SKILLS_REPO>` as a living Knowledge Base.
+
+## When to Activate
+- Investigating a new FM27 patch, feature, mechanic, or modding technique.
+- Auditing unverified forum/Reddit claims before promoting them into Skills or Rules.
+- Resuming a research session from `PROGRESS.md` or closing items in `KNOWLEDGE-GAPS.md`.
+
+## Required Inputs
+1. Research question or target FM27 patch/feature.
+2. Current state of `references/PROGRESS.md` and `KNOWLEDGE-GAPS.md`.
+
+## Step-by-Step Workflow
+1. **Session Recovery**: Read `README.md`, `PROGRESS.md`, `RESEARCH-ROADMAP.md`, and `KNOWLEDGE-GAPS.md` before starting new work. Never repeat verified work without a patch change or new evidence.
+2. **Apply Source Priority Hierarchy**:
+   1) Direct local FM27/Editor 27 read-only file & log verification (`VERIFIED`).
+   2) Official SI / Sega documentation & patch notes (`VERIFIED`).
+   3) Multiple independent reliable community/technical sources — SI Forums, FM-Arena, FM Workbench, FM Portugal, SortitoutSI, GitHub repos (`STRONGLY SUPPORTED` / `EXPERIMENTAL`).
+   4) Single forum/Reddit post -> **`HYPOTHESIS` at best; NEVER promote directly into a mandatory Rule**.
+3. **Classify Every Major Finding**:
+   - `VERIFIED` | `STRONGLY SUPPORTED` | `EXPERIMENTAL` | `HYPOTHESIS` | `UNKNOWN`.
+   - Record Source, Date, FM27 Patch Version (`27.2.1`), Verification Method, and Limitations.
+4. **Update Knowledge Base & Checkpoints**:
+   - Store detailed findings in topic directories (`match-engine/`, `tactics/`, `file-formats/`, etc.) — keep `SKILL.md` concise.
+   - Log new sources in `sources/source-registry.md`.
+   - Update `PROGRESS.md`, `KNOWLEDGE-GAPS.md`, and `CHANGELOG.md`.
+
+## Quality Checks
+- Zero fabricated mechanics, formulas, or URLs.
+- Explicit FM27 patch version on every document.
+- Single-source rumors stay `HYPOTHESIS`, never promoted to Rules.
+
+## Common Mistakes
+- Treating FM24/FM26 community guides as FM27 facts without verification.
+- Promoting a single Reddit thread into a permanent project Rule.
+- Bloating `SKILL.md` instead of placing deep documentation in reference files.
+
+## Output Format
+1. **Research Question & Patch Version**
+2. **Evidence-Classified Findings Table** (`VERIFIED` .. `UNKNOWN`)
+3. **Sources & Limitations**
+4. **Knowledge Base Files Updated & Remaining Gaps**
+
+## Reference Files
+- `references/README.md`
+- `references/PROGRESS.md`
+- `references/RESEARCH-ROADMAP.md`
+- `references/KNOWLEDGE-GAPS.md`
+- `references/sources\source-registry.md`
+- `references/compatibility\fm27-compatibility-and-versioning.md`

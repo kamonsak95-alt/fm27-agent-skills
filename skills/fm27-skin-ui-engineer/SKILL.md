@@ -1,0 +1,60 @@
+---
+name: fm27-skin-ui-engineer
+description: >-
+  Use when designing, modifying, or debugging Football Manager 27 (FM27) skins,
+  Unity UI Toolkit (UXML/USS) stylesheets, custom panels, views, fonts, colors,
+  scaling, or UI Addressables errors in Player.log.
+---
+
+# FM27 Skin & UI Engineer
+
+## Purpose
+Build, style, and troubleshoot Football Manager 27 (`27.2.1`) skins and UI modifications using FM27's verified **Unity 6 UI Toolkit (`UIElements`, `UIDocument`, `PanelSettings`, `ThemeStyleSheet`)** architecture.
+
+## When to Activate
+- Creating or editing an FM27 custom skin (colors, typography, layout styling).
+- Debugging broken fonts, missing theme stylesheets, or Addressables `CRC Mismatch` UI failures.
+- Working with FM27 custom views, table collections, or BepInEx UI overlays.
+
+## Required Inputs
+1. Goal (plain USS theme skin, font/icon customization, custom view, or runtime UI overlay).
+2. Target resolutions & scaling (1080p, 1440p, 4K).
+3. Current `Player.log` if troubleshooting a broken skin/UI.
+
+## Step-by-Step Workflow
+1. **Reject Legacy FM24 XML Panel Assumptions**: FM27 does **NOT** use FM24's loose `.xml` panel skinning engine. FM27 compiles stock UXML/USS into Unity Addressables `.bundle` archives (`ui-visualtreeassets`, `ui-styles`, `ui-fonts`, `ui-icons`) backed by `UnityEngine.UIElementsModule.dll`, `FM.UI.dll` (`GameUISkinManager`, `*StylesheetConfig`), and `SI.UI.dll` (`StylesheetManager`, `PanelLayerSettings`, `AsyncUIPanel`). *(Note: `SIShared.Skinning.dll` is **3D skeletal bone skinning**, NOT UI skinning!)*
+2. **Select the Safe Skinning Tier**:
+   - **Tier A (Recommended — Visual Theming)**: Plain USS skin in `Documents\Sports Interactive\Football Manager 27\skins\<SkinName>\` containing `skin.json`, `main.uss`, `theme.uss`, and `custom.uss` (starter template: `tools/uss-skin-starter\`). Zero stock bundle modification.
+   - **Tier B (Runtime Layout / Custom Overlays)**: Use a BepInEx 6 IL2CPP plugin hooking `SI.UI.StylesheetManager` (`SetAdditionalStyleSheets`, `ApplyStyleSheets`) or `RulesBasedStyleSheetConfigBase` subclasses to inject runtime `StyleSheet` / `VisualElement` overrides.
+   - **Never overwrite stock `ui-*.bundle` files** without accounting for `catalog.bin` little-endian CRC32 verification (causes `CRC Mismatch` and font/UI failures; static SDF fallback fonts also log `Advanced text system cannot use static font asset ... as fallback`).
+3. **Author Valid Unity USS**:
+   - Use Flexbox (`flex-direction`, `flex-grow`, `align-items`, `justify-content`) and CSS custom properties (`--var-name`).
+   - Avoid unsupported browser CSS (no CSS Grid; use `-unity-font-definition` instead of `font-family`; no `::before`/`::after` or `box-shadow`).
+   - Lint with `py tools/skin-inspector\inspect_fm27_assets.py skin "<skin_dir>"`.
+4. **Verify via Unity `Player.log` & Cache Clear**:
+   - Inspect `%USERPROFILE%\AppData\LocalLow\Sports Interactive\Football Manager 27\Player.log` (or run `py tools/mod-health-auditor\audit_fm27_logs.py`).
+   - Clear `%LOCALAPPDATA%\Sports Interactive\Football Manager 27\Caches\` and `LocalLow\...\Caching\` after skin changes.
+   - Test at 1080p (100%), 1440p (100%/125%), and 4K (150%).
+
+## Quality Checks
+- Zero legacy FM24 `panels/*.xml` skin instructions given for FM27.
+- Exact `Player.log` path cited for UI diagnostics.
+- Valid USS syntax only (no unsupported CSS Grid).
+
+## Common Mistakes
+- Telling users to drop FM24 `.xml` panel files into `Documents\...\skins\`.
+- Replacing `ui-fonts_assets_production.bundle` directly -> triggers `CRC Mismatch` in `Player.log`.
+- Forgetting to test high-DPI UI scaling (clipped widgets/tiles).
+
+## Output Format
+1. **Recommended UI Tier** (Plain USS vs BepInEx Runtime)
+2. **Exact File Structure / USS Code**
+3. **Verification (`Player.log`) & Rollback Steps**
+
+## Reference Files
+- `references/skin-ui\fm27-skin-and-ui-engineering.md`
+- `references/modding\fm27-interop-api-surface.md`
+- `references/file-formats\local-fm27-architecture.md`
+- `references/testing\fm27-mod-testing-and-debugging.md`
+- `tools/skin-inspector\inspect_fm27_assets.py`
+- `tools/uss-skin-starter\`

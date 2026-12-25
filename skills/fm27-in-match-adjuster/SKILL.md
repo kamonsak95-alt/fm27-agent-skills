@@ -1,0 +1,35 @@
+---
+name: fm27-in-match-adjuster
+description: >-
+  Use when making live in-match tactical adjustments in Football Manager 27 (FM27):
+  60'+ fatigue/stamina management, red-card reshapes, protecting a 1-0 lead, chasing
+  a goal against a low block, or countering live opposition shifts.
+---
+
+# FM27 In-Match Adjuster (Micro Skill)
+
+## Purpose
+Deliver fast, single-variable live matchday adjustments for FM27 (`27.2.1`) without breaking **Tactical Understanding** or rest defence.
+
+## Playbook by Live Match Situation
+
+| Situation | Immediate Surgical Adjustment | Why (FM27 `27.2.1` Grounding) |
+| :--- | :--- | :--- |
+| **Minute 60–70' Fatigue / Late Fade** | Sub lowest-`Stamina` pressing roles (`Pressing WB/FB`, `Channel Forward`, `Pressing DM/CM`) first; drop `Trigger Press` one notch or switch `Counter-Press` → `Regroup`. | Unmanaged fatigue decays explosive attributes ~10% post-60'; fresh high-`Pace` subs shred tired backlines (`STRONGLY SUPPORTED`). |
+| **Protecting a 1–0 Lead (75'+)** | Shift Mentality one step down (`Positive` → `Balanced`/`Cautious`); switch attacking WB to `Holding Full-Back/Wing-Back` (OOP); swap `Counter-Press` → `Regroup`; keep 1 rapid `Splitting Outlet` ST to pin 2 CBs. | Prevents late 70–90' transition concessions while retaining a counter outlet (`HYPOTHESIS` / `STRONGLY SUPPORTED`). |
+| **Chasing a Goal vs. Low Block** | Increase width to stretch back-5; avoid crowded central long shots (`Work Ball Into Box` + cutbacks/far-post crosses); invert 1 FB or push 1 DM higher while keeping `3-1` rest defence. | FM27 `27_1_0_47` xG model penalizes blocked/crowded shots `2–3.7×` harder than FM24 (`VERIFIED`). |
+| **Down to 10 Men (Red Card)** | Sacrifice the AM (or second ST) to preserve back-4 + double pivot (`4-4-1` or `4-2-3-0` OOP); drop to Mid/Low Block + `Regroup` + `Counter`. | Keeps horizontal compactness and central screening intact. |
+| **Conceding Counters Down One Flank** | Switch exposed flank's FB to `Holding Full-Back` (OOP) and assign same-side DM/CM to `Wide Covering` (OOP). | Fixes broken Pressing–Covering flank balance without changing formation. |
+
+## Rules
+- Change **1–2 levers at a time** — never overhaul the whole formation mid-match (tanks `Tactical Understanding` `50%` match weight).
+- Never use FM24 legacy duties (`Support`/`Attack`/`Defend`).
+
+## Output Format
+1. **Live Symptom** (1 line)
+2. **Exact In-Match Changes** (IP/OOP role or TI — max 3 actions)
+3. **Sub Priority** (which position/stamina profile to sub at 60'–75')
+
+## Reference
+- `references/tactics\opposition-counterplay-and-set-pieces.md`
+- `references/match-engine\fm27-match-engine-architecture.md`

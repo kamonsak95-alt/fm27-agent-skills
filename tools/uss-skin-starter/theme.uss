@@ -1,0 +1,12 @@
+/* FM27 Research Lab — High-Contrast Tactical Theme Variables */
+
+:root {
+    --fmrl-bg-primary: #0f172a;
+    --fmrl-bg-surface: #1e293b;
+    --fmrl-border-subtle: #334155;
+    --fmrl-text-primary: #f8fafc;
+    --fmrl-text-muted: #94a3b8;
+    --fmrl-accent-primary: #22c55e;
+    --fmrl-accent-warning: #f59e0b;
+    --fmrl-accent-danger: #ef4444;
+}

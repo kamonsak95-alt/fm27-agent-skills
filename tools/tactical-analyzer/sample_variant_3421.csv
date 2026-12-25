@@ -1,0 +1,6 @@
+match_id,opponent,home_away,gf,ga,xg_for,xg_against,shots_for,shots_against,ga_70_90
+1,TeamA,H,3,0,2.30,0.68,16,6,0
+2,TeamB,A,2,1,1.65,0.95,13,8,0
+3,TeamC,H,2,0,2.10,0.40,14,4,0
+4,TeamD,A,1,1,1.25,1.05,11,9,0
+5,TeamE,H,3,1,2.20,0.72,15,6,1

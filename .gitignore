@@ -1,0 +1,24 @@
+# Never commit backups, logs, or copyrighted FM27 game files
+backups/
+*.bundle
+*.fmf
+*.fm
+*.pkm
+*.lnc
+*.dbc
+*.edt
+*.ltc
+*.ltf
+*.dll
+*.exe
+*.dmp
+*.log
+*.bak
+*.zip
+*.rar
+.env
+.env.*
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
