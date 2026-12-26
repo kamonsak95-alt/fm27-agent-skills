@@ -8,6 +8,10 @@ description: >-
 
 # FM27 Research Analyst
 
+## Round 9 evidence · FM27 27.2.1+2536568 · Unity 6000.3.18f1-custom2
+
+[WEB-09](../../references/game-mechanics/round-09-evidence.md) · VERIFIED for the cited observations only. Group patch notices by publisher, author, date, version and platform. Treat cross-posts as one source and record whether only indexed text was available. A rollout announcement cannot identify the installed build.
+
 ## Round 8 evidence · FM27 27.2.1+2536568 · Unity 6000.3.18f1-custom2
 
 [LOC-10 / WEB-08](../../references/game-mechanics/round-08-evidence.md) · VERIFIED source observations only. Record archive, entry, decoded byte offset (zero-based), build, date and extraction method. Separate SI staff announcements from replies. A forum mention of 27.2.2 leaves release status UNKNOWN pending an official changelist.

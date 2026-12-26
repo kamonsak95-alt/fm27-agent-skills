@@ -8,6 +8,10 @@ description: >-
 
 # FM27 Graphics Fixer (Micro Skill)
 
+## Round 9 evidence · FM27 27.2.1+2536568 · Unity 6000.3.18f1-custom2
+
+[LOC-16](../../references/game-mechanics/round-09-evidence.md) · VERIFIED for the cited observations only. Compare catalog CRC, CRC32 accumulated across decompressed streams in bundle order and Player.log Provided/calculated for each file. Preserve Thai font assets. Report a mismatch without assigning blame or changing the catalog.
+
 ## Round 8 evidence · FM27 27.2.1+2536568 · Unity 6000.3.18f1-custom2
 
 [LOC-12](../../references/game-mechanics/round-08-evidence.md) · VERIFIED source observations only. Check ui-fonts_assets_production.bundle CRC separately from graphics config.xml. Record expected and calculated values per run. Recheck Player.log after entering a match or replay before declaring success.

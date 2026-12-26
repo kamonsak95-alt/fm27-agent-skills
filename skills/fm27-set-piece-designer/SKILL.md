@@ -8,6 +8,10 @@ description: >-
 
 # FM27 Set Piece Designer (Micro Skill)
 
+## Round 9 evidence · FM27 27.2.1+2536568 · Unity 6000.3.18f1-custom2
+
+[LOC-15 / LOC-16](../../references/game-mechanics/round-09-evidence.md) · VERIFIED for the cited observations only. ClubCorners rid 1001 carries width-100-percent in the inspected match bundle. Its load failed. Verify available throw-in controls in the save and evaluate corner outcomes separately from layout.
+
 ## Round 8 evidence · FM27 27.2.1+2536568 · Unity 6000.3.18f1-custom2
 
 [LOC-10 / LOC-11](../../references/game-mechanics/round-08-evidence.md) · VERIFIED source observations only. Check the throw-in zone and side first. Text rules out individual instructions in the middle third and for attacking throws in the defensive third. Verify controls in the save. Separate wide routines from direct shots. Free Kicks and Corners each have max_sessions_per_week = 1 in training_sessions.jsb. This is a row limit, not evidence of optimal training.

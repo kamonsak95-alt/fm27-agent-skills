@@ -8,6 +8,10 @@ description: >-
 
 # FM27 Skin & UI Engineer
 
+## Round 9 evidence · FM27 27.2.1+2536568 · Unity 6000.3.18f1-custom2
+
+[LOC-15 / LOC-16](../../references/game-mechanics/round-09-evidence.md) · VERIFIED for the cited observations only. Match full selector parts and pseudo-states against VisualTreeAsset references.RefIds and data.m_Classes. Four class names end in __item--selected. Check the specific node rid and bundle load before claiming a live match. Cascade remains UNKNOWN.
+
 ## Round 8 evidence · FM27 27.2.1+2536568 · Unity 6000.3.18f1-custom2
 
 [LOC-12](../../references/game-mechanics/round-08-evidence.md) · VERIFIED source observations only. Treat raw strings at 94025 and 116530 as fragments. Resolve the full selector and token in a deserialized StyleSheet and match its VisualTreeAsset before suggesting USS. UXML binding and loose main.uss loading remain UNKNOWN. Verify match UI after a match or replay.

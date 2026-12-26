@@ -7,6 +7,10 @@ description: >-
 
 # FM27 Crash Triage (Micro Skill)
 
+## Round 9 evidence · FM27 27.2.1+2536568 · Unity 6000.3.18f1-custom2
+
+[LOC-16](../../references/game-mechanics/round-09-evidence.md) · VERIFIED for the cited observations only. Group retries by session, request and ID. Here 44 lines covered 11 IDs with three retries each. Separate FMKitSwitcher replay markers from successful rendering and require a fatal trace for crash attribution.
+
 ## Round 8 evidence · FM27 27.2.1+2536568 · Unity 6000.3.18f1-custom2
 
 [LOC-12](../../references/game-mechanics/round-08-evidence.md) · VERIFIED source observations only. Correlate HarmonyX ReflectionTypeLoadException, CRC Mismatch and the fatal stack by session, timestamp and reproduction step. Without a causal trace, report separate symptoms and UNKNOWN cause.
@@ -25,7 +29,7 @@ Pinpoint the exact root cause of an FM27 (`27.2.1`, Unity `6000.3.18f1-custom2`)
 | Log Signature | Verified Root Cause | Exact Safe Fix |
 | :--- | :--- | :--- |
 | `CRC Mismatch` on `AddrData\portraits_assets_all.bundle` + `NullReferenceException` in `FM.UI.NewGenPortraitTextureLoader` | Stale cached `catalog_info.bin` (`-231113053.bin`) in `LocalLow\...\com.unity.addressables\` OR outdated Photoreal Faces mod after Steam Verify | Close FM27 → back up & clear `%USERPROFILE%\AppData\LocalLow\Sports Interactive\Football Manager 27\com.unity.addressables\` → re-run Photoreal Faces `INSTALL.bat` if using that mod. |
-| `CRC Mismatch` on `aa\StandaloneWindows64\ui-*.bundle` | Modded stock `.bundle` (e.g., Thai font or match UI preload) mismatching `catalog.bin` | Back up `.bundle` + `db\2700\lnc\` → Steam Verify → restore `.lnc` AND move/remove the **14 re-downloaded licensing `.dbc` files** + `edt\permanent\fake.edt` → clear all 3 cache folders (`Caches\`, `Caching\`, `com.unity.addressables\`) → re-apply font/Photoreal mods. |
+| UI bundle CRC mismatch | Catalog and loaded data differ. Origin UNKNOWN. | Verify the three CRC readings per file, preserve Thai assets and request explicit approval before any repair. Require a timestamped backup and rollback plan. |
 | Brazilian clubs revert to 3-letter names (`FLA`, `SEP`, `CEC`) after Steam Verify | Steam Verify re-downloaded **14 licensing `.dbc` files** (`brazil_kits.dbc`, `Licensing2.dbc`, `licensing_fm27.dbc`, etc.) + `fake.edt` (`VERIFIED`) | Close FM27 → move those 14 Steam-restored `.dbc` files + `fake.edt` to backup → clear `Caches\dbcs\`. |
 | 2 blank rows between `Türkçe` and `العربية` in Language dropdown | Custom Latin+Thai font bundle (`FM-Thai-Regular SDF`) omits Greek (`Ελληνικά`) & Cyrillic (`Русский`) glyphs (`VERIFIED`) | Cosmetic only — does not affect Thai/English gameplay or CJK/Arabic fallback bundles. |
 | `No Theme Style Sheet set to PanelSettings` (4 warnings, 0 exceptions) | **Normal vanilla FM27 `27.2.1` startup behavior** (`VERIFIED`) | Ignore — not a crash cause. |

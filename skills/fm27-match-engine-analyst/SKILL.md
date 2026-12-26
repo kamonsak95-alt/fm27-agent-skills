@@ -8,6 +8,10 @@ description: >-
 
 # FM27 Match Engine Analyst
 
+## Round 9 evidence · FM27 27.2.1+2536568 · Unity 6000.3.18f1-custom2
+
+[LOC-13](../../references/game-mechanics/round-09-evidence.md) · VERIFIED for the cited observations only. Treat tactic.SelectedPlayerInstruction and tactic.SelectedTeamInstructionOption as UI selections. Record the effective change and on-pitch actions separately. A selected option cannot establish engine precedence.
+
 ## Round 8 evidence · FM27 27.2.1+2536568 · Unity 6000.3.18f1-custom2
 
 [LOC-10](../../references/game-mechanics/round-08-evidence.md) · VERIFIED source observations only. Role suitability text at 17013488 and 17013564 describes fit. Trait precedence over PI or TI is UNKNOWN. Compare matched contexts and record actual actions per opportunity before attributing changes to a trait.

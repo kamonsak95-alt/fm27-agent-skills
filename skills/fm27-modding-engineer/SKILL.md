@@ -8,6 +8,10 @@ description: >-
 
 # FM27 Modding Engineer
 
+## Round 9 evidence · FM27 27.2.1+2536568 · Unity 6000.3.18f1-custom2
+
+[LOC-13 / LOC-15](../../references/game-mechanics/round-09-evidence.md) · VERIFIED for the cited observations only. Record build and bundle with the object PathID, then resolve rid within that object. Treat m_path as a binding string. Verify the actual interop member independently before use.
+
 ## Round 8 evidence · FM27 27.2.1+2536568 · Unity 6000.3.18f1-custom2
 
 [LOC-12](../../references/game-mechanics/round-08-evidence.md) · VERIFIED source observations only. For IL2CPP, verify types and members on this build. Skip automation on type failure, condition -1 outside the plugin range or fatigue timeout. Log the missing field and retry count. Never substitute zero or issue training changes with incomplete data.

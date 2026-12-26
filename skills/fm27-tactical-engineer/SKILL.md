@@ -8,6 +8,10 @@ description: >-
 
 # FM27 Tactical Engineer
 
+## Round 9 evidence · FM27 27.2.1+2536568 · Unity 6000.3.18f1-custom2
+
+[LOC-13](../../references/game-mechanics/round-09-evidence.md) · VERIFIED for the cited observations only. For each OI target record binding.Index, binding.Position and the personalised toggle before and after a swap. Recheck both phases of the XI. Which instruction follows the player remains UNKNOWN.
+
 ## Round 8 evidence · FM27 27.2.1+2536568 · Unity 6000.3.18f1-custom2
 
 [LOC-10](../../references/game-mechanics/round-08-evidence.md) · VERIFIED source observations only. Check each trait against player and team instructions (PI/TI) across the entire IP/OOP XI. For Cuts Inside From Both Wings identify who holds width and who covers after loss. Check half-space, stopper cover, pressing cover, outlets and rest defence. Trait precedence is UNKNOWN.

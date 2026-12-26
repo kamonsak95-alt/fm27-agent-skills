@@ -8,6 +8,10 @@ description: >-
 
 # FM27 In-Match Adjuster (Micro Skill)
 
+## Round 9 evidence · FM27 27.2.1+2536568 · Unity 6000.3.18f1-custom2
+
+[LOC-13 / LOC-14](../../references/game-mechanics/round-09-evidence.md) · VERIFIED for the cited observations only. Separate team and player tweaks using the visible selection. If a goal intervenes, record pending, cancelled or confirmed before measuring the effect. The prompt at 22059656 does not establish automatic application.
+
 ## Round 8 evidence · FM27 27.2.1+2536568 · Unity 6000.3.18f1-custom2
 
 [LOC-10](../../references/game-mechanics/round-08-evidence.md) · VERIFIED source observations only. Record player and position Opposition Instructions (OI) before and after a flank swap. Overlap precedence is UNKNOWN. Test urgency separately at matched minute and score with mentality fixed. The prompt alone cannot establish button effects.
