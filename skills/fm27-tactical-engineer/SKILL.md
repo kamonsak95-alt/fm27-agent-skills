@@ -8,6 +8,10 @@ description: >-
 
 # FM27 Tactical Engineer
 
+## Round 10 · FM27 27.2.1+2536568 · Unity 6000.3.18f1-custom2
+
+Use the paired trait reasons in R10-L1. For a right winger cutting in, compare left foot, carrying and delivery, then name both width provider and covering player. Test one change. [Evidence](../../references/tactics/round-10-experiments.md) · [Local fields](../../references/game-mechanics/round-10-evidence.md)
+
 ## Round 9 evidence · FM27 27.2.1+2536568 · Unity 6000.3.18f1-custom2
 
 [LOC-13](../../references/game-mechanics/round-09-evidence.md) · VERIFIED for the cited observations only. For each OI target record binding.Index, binding.Position and the personalised toggle before and after a swap. Recheck both phases of the XI. Which instruction follows the player remains UNKNOWN.
@@ -40,8 +44,8 @@ Engineer, audit, and optimize Football Manager 27 (`27.2.x`) dual-phase tactics 
    - **Pressing–Covering Balance**: Pair `Pressing Full-Back`/`Wing-Back` with `Wide Covering DM/CM` or `Covering Wide CB`.
    - **Outlet Budget**: Maximum 1–2 non-tracking `Outlet` OOP roles (`Central/Splitting/Wide/Inside Outlet`).
    - **Rest Defence**: Lock at least `3-2`, `3-1`, or `2-3` players behind the ball (note: 27.2.0 keeps DMs deeper and FBs aligned on counters).
-4. **Control Tactical Complexity, Slot Split & Training** (`VERIFIED` `simatch.fmf` / `training.fmf` / `constants.fmf`): Match Effectiveness = **`50%` Tactical Understanding + `25%` Player Buy-In + `15%` Next Match Info + `10%` Player Ability** (thresholds: Moderate `66`, High `80`; trend `3` matches / `±10`). Complexity = **`60%` Team (`0..49`) + `30%` Player (`0..9`) + `10%` Opposition**. Training slot split: `1` tactic = **`100%`**, `2` = `80/20`, `3` = `80/10/10`. Weekly session caps: `Tactical Understanding ≤16`, `Match Prep ≤9`, `Physical & Recovery ≤21` — watch for the **Recovery Overload Trap** (e.g., 13 recovery vs 1 tactical session stalling Understanding below `66`). Keep `Club Pro Senior - Tactical Focus - Balanced` (`TU=8` in 1-match / `TU=16` in 0-match weeks; avoid `3`-pt items like `COUNTER_PRESS`, `MUCH_SHORTER`, `PLAY_THROUGH_THE_PRESS`, `FALSE_NINE`, `FREE_ROLE`, `DROPPING_DEFENSIVE_MIDFIELDER` early in rebuilds); switch to `Fixture Congestion` in `≥3`-match weeks. Never break promises to Team Leaders (`25%` Buy-In hit). Design final-third patterns for unobstructed central cutbacks & far-post arrivals (`27_1_0_47` xG penalizes blocked/angled shots `2–3.7×` harder than FM24). Aerial height scouting (`tables.fmf`): Male CB/ST **`≥189 cm`** unlocks `JR 16–20`; Female **`≥175 cm`** (`15+`); Male GK **`≥195 cm`** (`AR 16–20`).
-5. **Define Set Pieces & OIs**: Blend near-post decoys with **far-post aerial threats** or **short corners** (FM27 AI stacks the near post heavily); hybrid 6-yard zonal + man-marking on defending corners; targeted OIs only (`Show Onto Weaker Foot`, selective press on slow DLPs).
+4. Inspect Tactical Understanding, Buy-In, Next Match Information and Player Ability separately. The 0.25 Buy-In weight is not a 25% penalty per promise. Check the weakest area before changing training.
+5. Separate OIs from marking PIs. Test one set-piece delivery at a time with counter cover.
 6. **Attach Controlled Test Plan**: Tag every untested blueprint as `HYPOTHESIS` and define a ≥20-match single-variable test tracking `xGD/90`, `xG/Shot`, `Shots Faced Inside Box`, and `Minutes 70-90 GA`.
 
 ## Quality Checks

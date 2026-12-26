@@ -8,6 +8,10 @@ description: >-
 
 # FM27 Set Piece Designer (Micro Skill)
 
+## Round 10 · FM27 27.2.1+2536568 · Unity 6000.3.18f1-custom2
+
+Check shooting-range, wide and deep free kicks separately. Staff suggestion timing in R10-L2 is not a cooldown. Count goals per delivery by restart type and compare like zones. [Evidence](../../references/tactics/round-10-experiments.md) · [Local fields](../../references/game-mechanics/round-10-evidence.md)
+
 ## Round 9 evidence · FM27 27.2.1+2536568 · Unity 6000.3.18f1-custom2
 
 [LOC-15 / LOC-16](../../references/game-mechanics/round-09-evidence.md) · VERIFIED for the cited observations only. ClubCorners rid 1001 carries width-100-percent in the inspected match bundle. Its load failed. Verify available throw-in controls in the save and evaluate corner outcomes separately from layout.
@@ -22,7 +26,7 @@ Untested tactics are HYPOTHESIS. Change one variable over at least 20 matches pe
 Design high-xG attacking set-piece routines and counter-proof defending setups tailored to a squad's actual aerial (`Jumping Reach`, `Heading`, height) and delivery (`Corners`, `Free Kick Taking`, `Crossing`) profiles in FM27 (`27.2.1`).
 
 ## Core Verified Grounding
-- **Height/Aerial Thresholds (`tables.fmf`, `VERIFIED`)**: Outfield `Jumping Reach` jumps cleanly at **Male `≥189 cm`** (`good=16`, `+2` over `186 cm`) and **Female `≥175 cm`**; GK `Aerial Reach` at **Male `≥195 cm`** / **Female `≥184 cm`**.
+- Use actual aerial attributes and availability. Record substitutions and the resulting priority list.
 - **Headers (HYPOTHESIS)**: Track crowding and visibility at contact. The native conversion from model coefficients to probabilities is UNKNOWN.
 - **Free Kicks (HYPOTHESIS)**: Test central direct shots and angled deliveries separately. Compare outcomes within matched zones.
 
@@ -44,7 +48,7 @@ Design high-xG attacking set-piece routines and counter-proof defending setups t
 - **Zonal 6-Yard Box (3 players)**: Top 3 `Jumping Reach` + `Positioning` players across near-post, central, and far-post 6-yard zones.
 - **Man-Mark (3–4 players)**: Assign directly to opponent's highest aerial threats.
 - **Edge of Area (1–2 players)**: Block short-corner and cutback shooters.
-- **Stay Forward (1 player)**: Fastest `Outlet` forward — forces opponent to keep 2 defenders back.
+- **Stay Forward (1 player)**: Fastest `Outlet` forward — check how many opponents stay back.
 
 ## Output Format
 1. **Squad Aerial Audit** (Top 3 aerial targets + Taker)

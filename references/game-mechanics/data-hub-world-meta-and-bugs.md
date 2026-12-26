@@ -41,7 +41,7 @@ Always evaluate Data Hub visualizations in **3–5 match blocks** (minimum 10–
 
 | Known Issue (`27.2.x`) | Community / SI Workaround |
 | :--- | :--- |
-| Windows startup `Access Violation` crash | Disable Hypervisor/VBS (`bcdedit /set hypervisorlaunchtype off` & `vsmlaunchtype off`) + restart PC + clear AppData caches + Steam Verify |
+| Windows startup Access Violation | UNKNOWN cause. Preserve OS protections and inspect the faulting module and recent changes. |
 | Pre-match Player Warm-Up infinite hang | Remove outdated custom skins/mods, verify files, or bypass locked fixture via Instant Result / Holiday |
 | macOS "Leave Match" post-match crash | Bypass via Instant Result or holidaying matchdays |
 | Long-session UI slowdown / RAM retention | Restart FM27 every few hours to flush cached scouting/transfer memory |

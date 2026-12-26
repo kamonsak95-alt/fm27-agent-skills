@@ -1,20 +1,20 @@
 # FM27 Agent Skills
 
-[English](#english) · [ภาษาไทย](#thai) · [Round 9](references/game-mechanics/round-09-evidence.md) · [MIT](LICENSE)
+[English](#english) · [ภาษาไทย](#thai) · [Round 10](references/game-mechanics/round-10-evidence.md) · [MIT](LICENSE)
 
 **FM27 `27.2.1+2536568` · Unity `6000.3.18f1-custom2` · 2026-12-26**
 
 <a id="english"></a>
 ## English
 
-Ten [Agent Skills](https://agentskills.io/) for Football Manager 2027. Use them with Codex, Antigravity or another compatible agent to review tactics, plan player development and investigate mod issues. Bring a screenshot, match CSV or log from your own save.
+Fourteen [Agent Skills](https://agentskills.io/) for Football Manager 2027. Use them with Codex, Antigravity or another compatible agent to review tactics, plan player development and investigate mod issues. Bring a screenshot, match CSV or log from your own save.
 
 ### Quick start
 
 With Node.js and npm installed, pick one option from the [Skills CLI](https://github.com/vercel-labs/skills) examples below.
 
 ```bash
-# Install all ten skills globally
+# Install all fourteen skills globally
 npx skills add kamonsak95-alt/fm27-agent-skills --skill "*" -g -y
 
 # Or install only the tactical engineer
@@ -45,6 +45,16 @@ git clone https://github.com/kamonsak95-alt/fm27-agent-skills.git
 | [`fm27-squad-recruiter`](skills/fm27-squad-recruiter/SKILL.md) | Assess role fit, wages and development plans across all three training slots. |
 | [`fm27-crash-triage`](skills/fm27-crash-triage/SKILL.md) | Read Unity and BepInEx logs. Separate repeated warnings from crash evidence. |
 | [`fm27-graphics-fixer`](skills/fm27-graphics-fixer/SKILL.md) | Check missing images, duplicate XML mappings and bundle CRC mismatches. |
+| [`fm27-training-specialist`](skills/fm27-training-specialist/SKILL.md) | Training and development |
+| [`fm27-transfer-negotiator`](skills/fm27-transfer-negotiator/SKILL.md) | Transfers and contracts |
+| [`fm27-man-management`](skills/fm27-man-management/SKILL.md) | Dressing room and promises |
+| [`fm27-editor-specialist`](skills/fm27-editor-specialist/SKILL.md) | Editor and registration rules |
+
+### Round 10
+
+Four new specialists cover schedules, contracts, player conversations and registration. Try asking which players a club can register after a transfer, or compare two offers with different sell-on terms. The CSV analyzer supports actual match duration and shots faced inside the box.
+
+[Field guide and Man Utd example](references/game-mechanics/round-10-evidence.md) · [SI updates](references/game-mechanics/round-10-official.md) · [Training](references/player-development/round-10-development.md) · [Tactics studies](references/tactics/round-10-experiments.md) (Thai reports)
 
 ### What changed in Round 9
 
@@ -69,14 +79,14 @@ Unofficial community project, independent of Sports Interactive and SEGA. No gam
 <a id="thai"></a>
 ## ภาษาไทย
 
-ชุด [Agent Skills](https://agentskills.io/) 10 ตัวสำหรับ Football Manager 2027 ใช้กับ Codex, Antigravity หรือผู้ช่วยที่รองรับมาตรฐานเดียวกัน เพื่อวิเคราะห์แผน วางแนวทางพัฒนานักเตะ และหาสาเหตุปัญหาม็อด เริ่มได้จากภาพหน้าจอ ไฟล์สถิติ CSV หรือ log จากเซฟของคุณ
+ชุด [Agent Skills](https://agentskills.io/) 14 ตัวสำหรับ Football Manager 2027 ใช้กับ Codex, Antigravity หรือผู้ช่วยที่รองรับมาตรฐานเดียวกัน เพื่อวิเคราะห์แผน วางแนวทางพัฒนานักเตะ และหาสาเหตุปัญหาม็อด เริ่มได้จากภาพหน้าจอ ไฟล์สถิติ CSV หรือ log จากเซฟของคุณ
 
 ### เริ่มใช้งาน
 
 ติดตั้ง Node.js และ npm แล้วเลือกใช้คำสั่ง [Skills CLI](https://github.com/vercel-labs/skills) ข้อใดข้อหนึ่งด้านล่าง
 
 ```bash
-# ติดตั้งทั้ง 10 สกิลสำหรับทุกโปรเจกต์
+# ติดตั้งทั้ง 14 สกิลสำหรับทุกโปรเจกต์
 npx skills add kamonsak95-alt/fm27-agent-skills --skill "*" -g -y
 
 # หรือเลือกติดตั้งเฉพาะสกิลวางแผนการเล่น
@@ -107,6 +117,16 @@ git clone https://github.com/kamonsak95-alt/fm27-agent-skills.git
 | [`fm27-squad-recruiter`](skills/fm27-squad-recruiter/SKILL.md) | ประเมินความเหมาะกับบทบาท ค่าเหนื่อย และแผนพัฒนาจากทั้งสามช่องซ้อม |
 | [`fm27-crash-triage`](skills/fm27-crash-triage/SKILL.md) | อ่าน log ของ Unity และ BepInEx แยกคำเตือนซ้ำออกจากหลักฐานเกมล่ม |
 | [`fm27-graphics-fixer`](skills/fm27-graphics-fixer/SKILL.md) | ตรวจภาพหาย การจับคู่ ID ซ้ำใน XML และค่า CRC ของ bundle ที่ไม่ตรงกัน |
+| [`fm27-training-specialist`](skills/fm27-training-specialist/SKILL.md) | จัดซ้อม พัฒนาเยาวชน และตรวจความพร้อม |
+| [`fm27-transfer-negotiator`](skills/fm27-transfer-negotiator/SKILL.md) | เปรียบเทียบดีล ค่าเหนื่อย และเงื่อนไขสัญญา |
+| [`fm27-man-management`](skills/fm27-man-management/SKILL.md) | จัดการคำสัญญา เวลาลงสนาม และขวัญกำลังใจ |
+| [`fm27-editor-specialist`](skills/fm27-editor-specialist/SKILL.md) | ตรวจ Editor กฎลงทะเบียนและใบอนุญาต |
+
+### Round 10 เพิ่มอะไร
+
+เพิ่มผู้ช่วยเฉพาะทาง 4 ตัว ลองถามว่าซื้อนักเตะแล้วลงทะเบียนได้หรือยัง หรือให้เทียบสองดีลที่คิดส่วนแบ่งขายต่อต่างกัน เครื่องมือ CSV รองรับนาทีแข่งจริงและจำนวนลูกยิงที่เสียในกรอบแล้ว
+
+[หลักฐานและกรณี Man Utd](references/game-mechanics/round-10-evidence.md) · [ประกาศทางการ](references/game-mechanics/round-10-official.md) · [ตารางซ้อม](references/player-development/round-10-development.md) · [งานทดลองแทคติก](references/tactics/round-10-experiments.md)
 
 ### Round 9 พบอะไรเพิ่ม
 

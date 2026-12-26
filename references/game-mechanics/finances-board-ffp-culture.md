@@ -10,7 +10,7 @@
 ## 1. FFP & PSR Compliance
 
 - **Rolling Multi-Year Losses**: Monitor projected losses on the **Finances > FFP / PSR** screen continuously — do not wait until May.
-- **Wage-to-Revenue Discipline**: Keep total wages within sustainable club/league bands (~70–85% of revenue depending on tier).
+- Check competition-specific limits and the finance projection. A universal compliance ratio is UNKNOWN.
 - **Hidden Money Leaks**:
   - **Staff Wage Bloat**: Audit backroom staff salaries in July/August; negotiate mutual terminations for high-wage low-impact staff.
   - **Appearance / Unused-Sub Clauses & Escalators**: Minimize annual `Yearly Wage Rise %` and heavy appearance fees on rotation players.

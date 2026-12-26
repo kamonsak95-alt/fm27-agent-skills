@@ -9,7 +9,7 @@
 
 ## 1. Why Morale Directly Moves Match Results (`VERIFIED` + `STRONGLY SUPPORTED`)
 
-- **Player Buy-In = `25%` of Match Effectiveness (`VERIFIED` `simatch.fmf`)**. Collapsing dressing room atmosphere degrades on-pitch tactical execution regardless of raw attributes.
+- **Player Buy-In = `25%` of Match Effectiveness (`VERIFIED` `simatch.fmf`)**. The effect of a broken promise is UNKNOWN. See [R10-L3](round-10-evidence.md).
 - **Hierarchy & Social Groups**: Falling out with a **Team Leader** ripples through their Social Group and can trigger a dressing-room revolt.
 
 ## 2. Context-Matched Matchday Team Talks

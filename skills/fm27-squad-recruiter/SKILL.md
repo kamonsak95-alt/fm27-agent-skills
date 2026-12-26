@@ -2,10 +2,14 @@
 name: fm27-squad-recruiter
 description: >-
   Use when scouting, shortlisting, comparing transfer targets, auditing squad depth,
-  or negotiating contracts and wage structures in Football Manager 27 (FM27).
+  or checking player suitability for a role in Football Manager 27 (FM27).
 ---
 
 # FM27 Squad Recruiter (Micro Skill)
+
+## Round 10 · FM27 27.2.1+2536568 · Unity 6000.3.18f1-custom2
+
+Preserve case in filter IDs. Pcab and Ppab are scouting assessments, PCAB and PPAB are hidden fields. Compare both phases and separate signing eligibility, permit and competition list checks. [Evidence](../../references/game-mechanics/round-10-evidence.md)
 
 ## Round 9 evidence · FM27 27.2.1+2536568 · Unity 6000.3.18f1-custom2
 
@@ -20,22 +24,9 @@ Evaluate FM27 (`27.2.1`) transfer targets, squad depth, and contracts using veri
 
 ## Recruitment & Screening Checklist
 1. **Dual-Phase Fit First (`VERIFIED`)**: Never sign on IP stars alone — audit BOTH **In-Possession** and **Out-of-Possession** Key/Preferable attributes. Reject high-IP creators with weak `Stamina`/`Work Rate` if signing for a high-pressing OOP role.
-2. **Verified Physical & Height Benchmarks**:
-   - **Outfield Speed Meta (`EXPERIMENTAL`)**: Prioritize `Pace` + `Acceleration` on Wingers, Wing-Backs, and `Channel Forwards`; protect with `Stamina` for 60'+ output.
-   - **Height Thresholds (`tables.fmf`, `VERIFIED`)**:
-     - CB / Target Forward `Jumping Reach`: **Male `≥189 cm`** (`good=16`), **Female `≥175 cm`**.
-     - GK `Aerial Reach`: **Male `≥195 cm`** (`good=16`), **Female `≥184 cm`**.
-   - **Hidden Traits**: Avoid `Injury Proneness`, low `Consistency`, low `Professionalism`; value `Model Citizen` / `Model Professional` / `Resolute` for development and mentoring.
-3. **Age, Wonderkids & Staff Optimization**:
-   - `15–17`: Pre-arrange deals for foreign wonderkids at 16–17 so they arrive at 18 without rival hijacking; prioritize facilities + youth training + occasional sub minutes.
-   - `18–21`: Must get **20+ competitive senior matches/yr** (first team or loan with Good+ facilities & Regular Starter time); avoid >28 days without a match in trained position (`MAX_DAYS_WITHOUT_MATCH_FOR_MATCH_POSITION_TRAINING = 28`, `VERIFIED`).
-   - `25–27`: Peak resale window for non-core starters. **`30+` Aging Squad Leaders**: If a backup veteran (`30+`) clashes with a new tactical shape (e.g., winger in a back-3), never break promises (`25%` Buy-In hit) — sell proactively next window to fund high-`Stamina`/`Pace` wing-backs or core spine upgrades.
-   - **Staff Screening (`STRONGLY SUPPORTED`)**: Coaches (`Working with Youngsters` + matching `Model Citizen`/`Determined` personality + keep workloads `Light`/`Average`); Scouts (`JPA`, `JPP`, `Adaptability`); Medical (`Physiotherapy`).
-4. **Finances, TransferRoom, Sell-On Clauses, Loans & Youth Intakes (`STRONGLY SUPPORTED`)**:
-   - **FFP/PSR & Club Culture**: Keep total wages within ~70–85% of revenue; trim bloated staff wages; use `Finances > Adjust Budgets` slider; align signings with Board Vision/Club Culture (never buy 30+ mercenaries under a U23 youth mandate).
-   - **TransferRoom, Agents & Clauses**: Post exact role `Requirements` and scan `Pitch Opportunities` before transfer-listing; use `Ask Agent` tones (`Curious`/`Keen`/`Desperate`) and hire **Intermediaries** only for stubborn high-wage deadwood. Cash out existing **Sell-On Clauses** for liquidity or negotiate **30–50% Percentage of Next Sale** on wonderkids; use monthly loan fees + **Optional/Obligation to Buy** to move hard-to-sell stars.
-   - **Medical & Youth Intake Windows**: Screen injury history in the Medical Centre (hire Sports Scientists + Physios). Track yearly intakes via `World > Transfers > Youth Intake` (South America: **mid-January**; Western/Central Europe: **mid-March to early April**). Remember nation **Dynamic Youth Rating** shifts very slowly — invest in club Youth Facilities, Junior Coaching, Youth Recruitment, and HoYD personality/formation.
-   - Enforce strict wage tiers (`Star` > `Important` > `Regular` > `Squad` > `Youth`), reject `Match Highest Earner` / steep `Yearly Wage Rise %` (≤5%) / unnecessary promises (`25%` Buy-In hit), and audit registration (`HGC`, `HGN`, Foreign caps, U21 exemptions) BEFORE finalizing bids.
+2. Compare actual aerial, pace and technical attributes with role demands. Treat height tables as context only. Record uncertainty in scouting reports.
+3. Compare development minutes and available training with fm27-training-specialist. Use fm27-transfer-negotiator for contract costs and fm27-man-management for existing playing-time commitments.
+4. Return a conditional verdict if the permit, registration, scouting coverage or budget is unresolved.
 
 ## Output Format
 1. **Target Verdict** (`SIGN` / `LOAN` / `PASS`) + Dual-Phase IP/OOP Fit Score

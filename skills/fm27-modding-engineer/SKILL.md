@@ -8,6 +8,10 @@ description: >-
 
 # FM27 Modding Engineer
 
+## Round 10 · FM27 27.2.1+2536568 · Unity 6000.3.18f1-custom2
+
+Separate executable, database and save versions. Compare archive entries across builds. For rule changes consult fm27-editor-specialist and test isolated season boundaries. [Evidence](../../references/game-mechanics/round-10-evidence.md)
+
 ## Round 9 evidence · FM27 27.2.1+2536568 · Unity 6000.3.18f1-custom2
 
 [LOC-13 / LOC-15](../../references/game-mechanics/round-09-evidence.md) · VERIFIED for the cited observations only. Record build and bundle with the object PathID, then resolve rid within that object. Treat m_path as a binding string. Verify the actual interop member independently before use.
@@ -44,10 +48,7 @@ Develop, validate, debug, and maintain Football Manager 27 (`27.2.1`, Unity `600
    - Logs & load order: `py tools/mod-health-auditor\audit_fm27_logs.py`
    - Graphics XML hygiene: `py tools/graphics-validator\validate_config_xml.py "<graphics_dir>"`
    - Catalog CRC32, USS lint, `.fmf` v8 TOC & `.jsb` decode: `py tools/skin-inspector\inspect_fm27_assets.py <catalog|fmf|fmf-toc|fmf-jsb|skin> ...` *(requires Python 3.14+; Windows Store stub may shadow `python` on PATH)*.
-4. **Isolate & Fix Failures**:
-   - `CRC Mismatch` / **Post-Steam-Verify Playbook (`VERIFIED`)**: Back up modified `.bundle` + `db\2700\lnc\` before Steam Verify. Remember Steam Verify ALSO re-downloads **14 licensing `.dbc` files** (`brazil_kits.dbc`, `Licensing2.dbc`, `licensing_fm27.dbc`, `fm_27_italy_kits.dbc`, `japan_fake.dbc`, etc.) + `edt\permanent\fake.edt` (reverting Brazilian clubs to 3-letter names) AND resets custom `AddrData` bundles (e.g., Photoreal Faces `portraits_assets_all.bundle` — re-run `INSTALL.bat`). Always clear **all 3 cache folders** (`AppData\Local\...\Caches\`, `AppData\LocalLow\...\Caching\`, **AND `AppData\LocalLow\...\com.unity.addressables\`** — stale `-231113053.bin` causes `NewGenPortraitTextureLoader` crash on search!). Verify `Player.log` **after entering at least 1 live match/replay**, because menu-only launches mask `matchvisualtreeassetpreload.bundle`.
-   - `BepInEx` error / `method not found` after patch (e.g., `AppearanceOutfitObject.SetOutfitMaterial` absent in `27.2.1`) -> Regenerate `BepInEx\interop\`, binary-search `plugins\`, check plugin update, or set `enabled=false` in `doorstop_config.ini` for instant vanilla rollback.
-   - Missing graphics -> Fix malformed `config.xml`, ensure `<boolean id="preload" value="false"/>`, clear `AppData\Local\Sports Interactive\Football Manager 27\Caches\`.
+4. Reproduce in an isolated copy. Match errors to build and session. Inventory affected files and compare before and after a single change. Preserve fonts and licensing data. Live changes require explicit approval, a timestamped backup and rollback.
 
 ## Quality Checks
 - Verified backup + explicit rollback step included before any file edit.

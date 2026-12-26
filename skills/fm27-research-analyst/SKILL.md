@@ -8,6 +8,10 @@ description: >-
 
 # FM27 Research Analyst
 
+## Round 10 · FM27 27.2.1+2536568 · Unity 6000.3.18f1-custom2
+
+Compare announcement and rollout dates against the timestamp and author of each claim. Use R10-O1–O3 for patch scope. Recheck changed archive entries independently before carrying a finding forward. [Evidence](../../references/game-mechanics/round-10-official.md) · [Local fields](../../references/game-mechanics/round-10-evidence.md)
+
 ## Round 9 evidence · FM27 27.2.1+2536568 · Unity 6000.3.18f1-custom2
 
 [WEB-09](../../references/game-mechanics/round-09-evidence.md) · VERIFIED for the cited observations only. Group patch notices by publisher, author, date, version and platform. Treat cross-posts as one source and record whether only indexed text was available. A rollout announcement cannot identify the installed build.

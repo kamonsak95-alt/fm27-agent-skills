@@ -54,3 +54,11 @@ Every external and local source used across the FM27 Research Lab is cataloged h
 - LOC-16 VERIFIED • LOC-05 lines 23/244, LOC-08 lines 194–237/774, LOC-07 catalog + decompressed CRC32. Replay context STRONGLY SUPPORTED, successful rendering UNKNOWN.
 - WEB-09 VERIFIED • [Kyle Brown, SI Staff, 15 Dec 2026](https://community.sports-interactive.com/forums/topic/614008-fm27-update-2721-changelist/) indexed announcement 27.2.1, same publisher as WEB-08. Subsequent release UNKNOWN.
 - [Round 9 methods and limitations](../game-mechanics/round-09-evidence.md)
+
+## Round 10 • 2026-12-26 • FM27 27.2.1+2536568 • Unity 6000.3.18f1-custom2
+
+- R10-O1–O10 • [Official publication dates and limitations](../game-mechanics/round-10-official.md) • VERIFIED for cited announcements only. Later PC release UNKNOWN.
+- R10-T1–T7 • [Original experiments, languages and comparison limits](../tactics/round-10-experiments.md) • EXPERIMENTAL / HYPOTHESIS. No validated match outcomes in the target save.
+- R10-D • [Schedules, language offsets and training sources](../player-development/round-10-development.md) • VERIFIED records, training outcomes UNKNOWN.
+- R10-L1–L7 • [Read-only methods, field IDs and primary technical links](../game-mechanics/round-10-evidence.md) • LOC-01/02/05/07/08, media.fmf, filters.fmf, format.fmf, 2700_fm.xml, gameworld UI, Unity and BepInEx documentation. VERIFIED file contents only.
+- R10-Q • [CSV checks](../experiments/tactical-testing-framework.md) • VERIFIED on synthetic fixtures only.

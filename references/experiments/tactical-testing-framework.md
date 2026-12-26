@@ -54,3 +54,9 @@ Before claiming Variant B beats Control A:
 ## 3. Automated Companion Tool
 
 Use `tools/tactical-analyzer\analyze_tactics.py` (built in Phase 10) to ingest CSV match logs from Control vs Variant runs and automatically compute `xGD/90`, `xG/Shot`, late-game fade, and statistical confidence deltas.
+
+## Round 10 • 2026-12-26 • FM27 27.2.1+2536568 • Unity 6000.3.18f1-custom2
+
+VERIFIED for synthetic data only. Run python -B test_analyze_tactics.py from the tactical-analyzer directory, then analyze_tactics.py --control A.csv --variant B.csv. Supply one complete match per row. Use gf, ga, xg_for, xg_against, shots_for, shots_against, minutes, ga_70_90 and shots_faced_inside_box. Minutes must be positive. If the column is absent the tool warns and assumes 90 per match. Omit shootouts and use a consistent stoppage-time convention. Missing late or box observations anywhere in an arm leave that metric UNKNOWN. Pool goals and xG by exposure, and xG by total shots for shot quality. Example: +2 xGD over 210 minutes = +0.857 per 90. Zero shots gives undefined xG per shot. Late GA is per match.
+
+Keep patch, CA tier, Tactical Effectiveness, opponent, venue and the single changed instruction in the experiment record. The calculator does not verify matching, duplicate rows, independence or causality. Use at least 20 matches per arm and flag extra time and red cards separately.

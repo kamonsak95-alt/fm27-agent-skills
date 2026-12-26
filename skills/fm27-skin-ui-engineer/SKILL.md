@@ -8,6 +8,10 @@ description: >-
 
 # FM27 Skin & UI Engineer
 
+## Round 10 · FM27 27.2.1+2536568 · Unity 6000.3.18f1-custom2
+
+Check each OI toggle binding independently against R10-L5. A named asset, a successful copy and a rendered element are three distinct observations. Verify after replay. [Evidence](../../references/game-mechanics/round-10-evidence.md)
+
 ## Round 9 evidence · FM27 27.2.1+2536568 · Unity 6000.3.18f1-custom2
 
 [LOC-15 / LOC-16](../../references/game-mechanics/round-09-evidence.md) · VERIFIED for the cited observations only. Match full selector parts and pseudo-states against VisualTreeAsset references.RefIds and data.m_Classes. Four class names end in __item--selected. Check the specific node rid and bundle load before claiming a live match. Cascade remains UNKNOWN.
@@ -39,10 +43,7 @@ Build, style, and troubleshoot Football Manager 27 (`27.2.1`) skins and UI modif
    - Use Flexbox (`flex-direction`, `flex-grow`, `align-items`, `justify-content`) and CSS custom properties (`--var-name`).
    - Avoid unsupported browser CSS (no CSS Grid; use `-unity-font-definition` instead of `font-family`; no `::before`/`::after` or `box-shadow`).
    - Lint with `py tools/skin-inspector\inspect_fm27_assets.py skin "<skin_dir>"`.
-4. **Verify via Unity `Player.log` & Cache Clear**:
-   - Inspect `%USERPROFILE%\AppData\LocalLow\Sports Interactive\Football Manager 27\Player.log` (or run `py tools/mod-health-auditor\audit_fm27_logs.py`).
-   - Clear `%LOCALAPPDATA%\Sports Interactive\Football Manager 27\Caches\` and `LocalLow\...\Caching\` after skin changes.
-   - Test at 1080p (100%), 1440p (100%/125%), and 4K (150%). For `27.2.x` default-skin eyestrain/contrast issues, prioritize dark plain-USS themes; for long-session UI sluggishness (cached scouting/transfer RAM retention), advise restarting FM27 every few hours.
+4. Compare UI scaling and screenshots after a live match or replay. Preserve original assets and caches. Require approval, timestamped backup and rollback before any live change.
 
 ## Quality Checks
 - Zero legacy FM24 `panels/*.xml` skin instructions given for FM27.

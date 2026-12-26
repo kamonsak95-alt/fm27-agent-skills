@@ -8,6 +8,10 @@ description: >-
 
 # FM27 Match Engine Analyst
 
+## Round 10 · FM27 27.2.1+2536568 · Unity 6000.3.18f1-custom2
+
+Keep test environment, patch and TTS version separate. Use total minutes for rates and total shots for shot quality. Missing observations are UNKNOWN. Compare equal cohorts, never infer causal effects from leaderboards. [Evidence](../../references/tactics/round-10-experiments.md) · [Local fields](../../references/game-mechanics/round-10-evidence.md)
+
 ## Round 9 evidence · FM27 27.2.1+2536568 · Unity 6000.3.18f1-custom2
 
 [LOC-13](../../references/game-mechanics/round-09-evidence.md) · VERIFIED for the cited observations only. Treat tactic.SelectedPlayerInstruction and tactic.SelectedTeamInstructionOption as UI selections. Record the effective change and on-pitch actions separately. A selected option cannot establish engine precedence.
@@ -37,16 +41,12 @@ Diagnose FM27 (`27.2.x`) match performance, separate Match Engine mechanics from
    - `<10 matches`: High noise — do not declare a tactic "broken" on 3–5 games; diagnose structural symptoms as `HYPOTHESIS`.
    - `10–19 matches`: Directional `EXPERIMENTAL` signal only.
    - `≥20 matches`: Standard controlled comparison.
-3. **Apply Known FM27 `27.2.x` Engine Mechanics**:
-   - **FM24 → FM27 xG Model Shift (`24_5_2_2` → `27_1_0_47`, `VERIFIED`)**: Regular shots penalize closest occluding player **`3.19×`**, goal visibility **`2.19×`** (`3.72×` headers, `3.69×` volleys), central shot angle **`1.98×`**, and players between shot & goal **`1.63×`** (`2.21×` headers). Crowded-box shot spam produces poor true xG.
-   - **Momentum Graph Trap & Ratings Asymmetry (`VERIFIED`)**: `momentum_weightings_data.jsb` awards `30` momentum for blocked/saved shots and `20` for missed shots (`50` for central goals) — a tall Momentum Graph does NOT prove high shot quality (`xG/Shot`). `player_ratings_data.jsb` (`start_value=6700` = `6.7`) grants underdogs `+10%`/`+20%` upside multipliers (`1100`/`1200`) with no extra negative penalty (`1000`) for favorite upsets.
-   - **Physical Meta (`EXPERIMENTAL` — FM-Arena)**: `Pace` & `Acceleration` register ~`2×` per-point `xPts` impact vs most attributes (~`+0.9` goals/szn per `+1` ST `Pace`); `Jumping Reach` scales convexly above `9`; `Stamina` is a two-way fatigue multiplier preserving post-60' speed; `Work Rate` & hidden `Pressure` show heavy diminishing returns past `4`; `Consistency` & `Important Matches` run as a **single pre-match roll**.
-   - **27.2.0 / 27.2.1 Fixes**: `27.2.0` reduced uninstructed long shots, improved far-post & in-behind wide runs, deeper DM attacking positioning, improved FB counter-attack line holding, fewer risky GK box passes. `27.2.1` (Dec 15, 2026) fixed reloaded match detail/highlight bugs, Instant Result outcome-altering exploit, and legacy-save start-screen soft lock.
+3. Treat model coefficients as file observations. The conversion to probabilities is UNKNOWN. Compare shot location, obstruction and shot type. Separate momentum from shot quality.
 4. **Analyze Process Metrics & Data Hub**: Evaluate Data Hub visuals in **3–5 match blocks** (`STRONGLY SUPPORTED`): Shot Maps (high shots / low xG = low-block spam; low shots conceded / high xGA = exposed high line / cutbacks) and Passing Networks (zero thick lines to ST = isolated striker; single-flank clustering = predictable build-up). For live telemetry beyond default UI, note community tools like `FMMatchLens`. Run `py tools/tactical-analyzer\analyze_tactics.py --control <ctrl.csv> --variant <var.csv>` when CSVs are available. Compare `xGD/90`, `xG/Shot For`, `xG/Shot Against`, and `Late GA (70-90')`.
 5. **Separate Causation from Correlation**: Rule out finishing luck (Goals vs xG), red cards, set-piece spikes, fixture difficulty, and low Tactical Understanding before blaming the tactical shape.
 
 ## Quality Checks
-- Never fabricate internal formulas or claim causation from <10 matches.
+- Never fabricate internal formulas or claim causation from sample size alone.
 - Distinguish `VERIFIED` patch behavior from `EXPERIMENTAL` community findings.
 - Provide concrete next diagnostic metric or single-variable test.
 
