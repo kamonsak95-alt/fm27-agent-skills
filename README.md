@@ -7,6 +7,8 @@
 <a id="english"></a>
 ## English
 
+![FM27 Agent Skills — 14 skills for Football Manager 27 in Codex and Antigravity](assets/fm27-en.png)
+
 Fourteen [Agent Skills](https://agentskills.io/) for Football Manager 2027. Use them with Codex, Antigravity or another compatible agent to review tactics, plan player development and investigate mod issues. Bring a screenshot, match CSV or log from your own save.
 
 ### Quick start
@@ -78,6 +80,8 @@ Unofficial community project, independent of Sports Interactive and SEGA. No gam
 
 <a id="thai"></a>
 ## ภาษาไทย
+
+![FM27 Agent Skills — 14 สกิลสำหรับ Football Manager 27 บน Codex และ Antigravity](assets/fm27-th.png)
 
 ชุด [Agent Skills](https://agentskills.io/) 14 ตัวสำหรับ Football Manager 2027 ใช้กับ Codex, Antigravity หรือผู้ช่วยที่รองรับมาตรฐานเดียวกัน เพื่อวิเคราะห์แผน วางแนวทางพัฒนานักเตะ และหาสาเหตุปัญหาม็อด เริ่มได้จากภาพหน้าจอ ไฟล์สถิติ CSV หรือ log จากเซฟของคุณ
 
