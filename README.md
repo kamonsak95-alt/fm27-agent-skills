@@ -1,102 +1,127 @@
 # FM27 Agent Skills
 
-**Language / ภาษา:** [English](#english) | [ภาษาไทย](#ภาษาไทย)
+[English](#english) · [ภาษาไทย](#thai) · [Round 9](references/game-mechanics/round-09-evidence.md) · [MIT](LICENSE)
 
----
+**FM27 `27.2.1+2536568` · Unity `6000.3.18f1-custom2` · 2026-12-26**
 
 <a id="english"></a>
 ## English
 
-Evidence-based AI Agent Skills, Project Rules, Workflows, Reference Docs, and Read-Only CLI Tools for **Football Manager 2027 (FM27 `27.2.1`, Unity `6000.3.18f1-custom2`)**.
+Ten [Agent Skills](https://agentskills.io/) for Football Manager 2027. Use them with Codex, Antigravity or another compatible agent to review tactics, plan player development and investigate mod issues. Bring a screenshot, match CSV or log from your own save.
 
-Works with **Antigravity**, **Codex**, **Claude Code**, **Cursor**, and any agent supporting the [Agent Skills](https://agentskills.io/) specification.
+### Quick start
 
-### Quick Install (`npx skills`)
+With Node.js and npm installed, pick one option from the [Skills CLI](https://github.com/vercel-labs/skills) examples below.
 
 ```bash
-# Install all 10 FM27 skills (5 Macro + 5 Micro) globally
-npx skills add kamonsak95-alt/fm27-agent-skills -g -y
+# Install all ten skills globally
+npx skills add kamonsak95-alt/fm27-agent-skills --skill "*" -g -y
 
-# Or install a single skill
-npx skills add kamonsak95-alt/fm27-agent-skills@fm27-tactical-engineer -g -y
+# Or install only the tactical engineer
+npx skills add kamonsak95-alt/fm27-agent-skills --skill fm27-tactical-engineer -g -y
 ```
 
-### Two-Tier Architecture (5 Macro + 5 Micro Skills)
+**For the full research library**, clone the repository and open its root in your agent. A skills-only installation may omit the linked references, rules and Python tools.
 
-#### Macro Skills (System-Level Strategy & Architecture)
-| Skill | Purpose |
-| :--- | :--- |
-| `fm27-tactical-engineer` | Dual-phase IP (`40` active) + OOP (`39` active) tactical design, 5 compatibility invariants, Tactical Effectiveness (`50/25/15/10`) & Complexity (`60/30/10`) |
-| `fm27-match-engine-analyst` | Match Engine `27.2.x` behavior, `27_1_0_47` xG model analysis, physical meta, sample-size discipline, CSV comparison |
-| `fm27-modding-engineer` | Editor 27 (`27.2.1`) `.fmf` / Advanced Rules, `config.xml` graphics, BepInEx 6 IL2CPP plugins, backup & rollback safety |
-| `fm27-skin-ui-engineer` | Unity 6 UI Toolkit (UXML/USS) skinning, `skin.json` + `main.uss`, Addressables CRC32 diagnostics (`Player.log`) |
-| `fm27-research-analyst` | Evidence classification (`VERIFIED` → `UNKNOWN`), patch-aware verification, Knowledge Base maintenance |
+```bash
+git clone https://github.com/kamonsak95-alt/fm27-agent-skills.git
+```
 
-#### Micro Skills (Fast Single-Task Specialists)
-| Skill | Purpose |
-| :--- | :--- |
-| `fm27-in-match-adjuster` | Live matchday fixes: 60'+ stamina fade, protecting a 1–0 lead, chasing vs low block, red-card reshapes |
-| `fm27-set-piece-designer` | Attacking/defending corners, free kicks, throw-ins using verified `tables.fmf` height thresholds (`≥189 cm` / `≥195 cm`) |
-| `fm27-squad-recruiter` | Dual-phase scouting, physical/height screening, age development curve, wage-tier & contract hygiene |
-| `fm27-crash-triage` | One-pass root-cause diagnosis from `Player.log`, `com.unity.addressables`, and `BepInEx\LogOutput.log` |
-| `fm27-graphics-fixer` | Read-only scan, backup, and repair of malformed `config.xml` files and missing `preload="false"` flags |
+**Try this with a tactics screenshot**
 
-### Repository Contents
-- **`skills/`**: 10 TDD-verified Agent Skills (`SKILL.md`)
-- **`rules/`** & **`AGENTS.md`**: 7 evidence, patch-awareness, tactical-validation, and modding-safety rules
-- **`workflows/`**: 9 step-by-step operational runbooks
-- **`references/`**: Evidence-classified technical documentation (FM27 `27.2.1`)
-- **`tools/`**: 5 zero-dependency Python 3 utilities (`audit_fm27_logs.py`, `validate_config_xml.py`, `fm27_mod_guard.py`, `inspect_fm27_assets.py`, `analyze_tactics.py`) + plain-USS starter skin (`uss-skin-starter/`)
+> Use fm27-tactical-engineer. My right winger cuts inside and we concede counters down that flank. Who holds the width in possession and who covers after we lose the ball? Suggest one change and explain how to test it.
+
+### Choose a skill
+
+| Skill | When to use it |
+| --- | --- |
+| [`fm27-tactical-engineer`](skills/fm27-tactical-engineer/SKILL.md) | Build an XI for both phases. Check width, pressing cover and rest defence. |
+| [`fm27-match-engine-analyst`](skills/fm27-match-engine-analyst/SKILL.md) | Compare match CSVs using xGD/90, xG per shot and late goals conceded. |
+| [`fm27-modding-engineer`](skills/fm27-modding-engineer/SKILL.md) | Plan Editor changes and BepInEx compatibility checks with a rollback plan. |
+| [`fm27-skin-ui-engineer`](skills/fm27-skin-ui-engineer/SKILL.md) | Trace USS selectors to UI elements and investigate font and layout issues. |
+| [`fm27-research-analyst`](skills/fm27-research-analyst/SKILL.md) | Check patch claims against game files and dated announcements. |
+| [`fm27-in-match-adjuster`](skills/fm27-in-match-adjuster/SKILL.md) | Recheck opposition instructions after a position swap and track pending tweaks. |
+| [`fm27-set-piece-designer`](skills/fm27-set-piece-designer/SKILL.md) | Design and test corners, free kicks and throw-ins by zone. |
+| [`fm27-squad-recruiter`](skills/fm27-squad-recruiter/SKILL.md) | Assess role fit, wages and development plans across all three training slots. |
+| [`fm27-crash-triage`](skills/fm27-crash-triage/SKILL.md) | Read Unity and BepInEx logs. Separate repeated warnings from crash evidence. |
+| [`fm27-graphics-fixer`](skills/fm27-graphics-fixer/SKILL.md) | Check missing images, duplicate XML mappings and bundle CRC mismatches. |
+
+### What changed in Round 9
+
+- **Opposition instructions** — The UI stores separate player and position fields. Which instruction takes priority after a swap remains `UNKNOWN`.
+- **Training** — 21 of 99 main templates schedule Individual Development only in the Extra slot. Check all three slots before concluding a plan has none.
+- **UI diagnostics** — Four class names share the suffix `__item--selected`. Check the full selector and the target element. For bundle errors, compare the catalog CRC, decompressed data and `Player.log` after a match or replay.
+
+Read [Round 8](references/game-mechanics/round-08-evidence.md) and [Round 9](references/game-mechanics/round-09-evidence.md) for methods and limits. Both reports are in Thai. The [source registry](references/sources/source-registry.md) lists the evidence.
+
+### Evidence and safety
+
+`VERIFIED` applies only to the observation described. Other labels are `STRONGLY SUPPORTED`, `EXPERIMENTAL`, `HYPOTHESIS` and `UNKNOWN`. Untested tactics start as hypotheses. For comparisons, change one variable and use at least 20 matches per group. [Testing guide](references/experiments/tactical-testing-framework.md)
+
+Treat game files and Documents as read-only by default. Require approval, a timestamped backup and a rollback plan before changing live files. Remove personal details before sharing logs.
+
+Browse [7 rules](rules/), [9 workflows](workflows/) and [5 Python tools plus a USS starter](tools/). The [asset inspector](tools/skin-inspector/inspect_fm27_assets.py) uses Python 3.14+ for Zstandard decoding. The starter is experimental.
+
+Unofficial community project, independent of Sports Interactive and SEGA. No game binaries are bundled. [MIT License](LICENSE)
 
 ---
 
-<a id="ภาษาไทย"></a>
+<a id="thai"></a>
 ## ภาษาไทย
 
-ชุด **AI Agent Skills**, กฎการทำงาน (Rules), ขั้นตอนงาน (Workflows), เอกสารอ้างอิงเชิงประจักษ์ และเครื่องมือ Python CLI สำหรับ **Football Manager 2027 (FM27 `27.2.1`, Unity `6000.3.18f1-custom2`)**
+ชุด [Agent Skills](https://agentskills.io/) 10 ตัวสำหรับ Football Manager 2027 ใช้กับ Codex, Antigravity หรือผู้ช่วยที่รองรับมาตรฐานเดียวกัน เพื่อวิเคราะห์แผน วางแนวทางพัฒนานักเตะ และหาสาเหตุปัญหาม็อด เริ่มได้จากภาพหน้าจอ ไฟล์สถิติ CSV หรือ log จากเซฟของคุณ
 
-ใช้งานได้กับ **Antigravity**, **Codex**, **Claude Code**, **Cursor** และ Agent ที่รองรับมาตรฐาน [Agent Skills](https://agentskills.io/)
+### เริ่มใช้งาน
 
-### วิธีติดตั้งด่วน (`npx skills`)
+ติดตั้ง Node.js และ npm แล้วเลือกใช้คำสั่ง [Skills CLI](https://github.com/vercel-labs/skills) ข้อใดข้อหนึ่งด้านล่าง
 
 ```bash
-# ติดตั้งครบทั้ง 10 สกิล (5 Macro + 5 Micro) แบบ Global
-npx skills add kamonsak95-alt/fm27-agent-skills -g -y
+# ติดตั้งทั้ง 10 สกิลสำหรับทุกโปรเจกต์
+npx skills add kamonsak95-alt/fm27-agent-skills --skill "*" -g -y
 
-# หรือเลือกติดตั้งเฉพาะสกิลที่ต้องการ
-npx skills add kamonsak95-alt/fm27-agent-skills@fm27-tactical-engineer -g -y
+# หรือเลือกติดตั้งเฉพาะสกิลวางแผนการเล่น
+npx skills add kamonsak95-alt/fm27-agent-skills --skill fm27-tactical-engineer -g -y
 ```
 
-### โครงสร้างสกิล 2 ชั้น (5 Macro + 5 Micro)
+**หากต้องการใช้เอกสารวิจัยครบชุด** ให้โคลน repo แล้วเปิดโฟลเดอร์หลักในแอป เพราะการติดตั้งเฉพาะสกิลอาจไม่รวมเอกสารอ้างอิง กฎ และเครื่องมือ Python
 
-#### Macro Skills (สกิลภาพรวมระดับระบบใหญ่)
+```bash
+git clone https://github.com/kamonsak95-alt/fm27-agent-skills.git
+```
+
+**ลองแนบภาพหน้าแทคติกแล้วถามแบบนี้**
+
+> ใช้ fm27-tactical-engineer ช่วยดูแผนนี้หน่อย ปีกขวาชอบตัดเข้าในแล้วทีมโดนสวนฝั่งนั้นบ่อย ตอนมีบอลใครควรยืนกว้าง แล้วตอนเสียบอลใครคอยซ้อน ขอปรับแค่จุดเดียวพร้อมวิธีวัดผล
+
+### เลือกสกิลตามงาน
+
 | สกิล | ใช้ทำอะไร |
-| :--- | :--- |
-| `fm27-tactical-engineer` | ออกแบบและวิเคราะห์แผน Dual-Phase (IP `40` + OOP `39` บทบาท), เช็กสมดุล 5 ข้อ, คุม Tactical Effectiveness (`50/25/15/10`) และ Complexity (`60/30/10`) |
-| `fm27-match-engine-analyst` | วิเคราะห์ Match Engine `27.2.x`, โมเดล xG `27_1_0_47`, เมต้าค่าพลัง, ตีความสถิติแข่ง (`xGD/90`, `xG/Shot`) และเปรียบเทียบ CSV 20 นัด |
-| `fm27-modding-engineer` | ทำ/ซ่อมม็อด Editor 27 (`.fmf` / Advanced Rules), แพ็กกราฟิก `config.xml`, BepInEx 6 IL2CPP, ระบบสำรองและ Rollback ปลอดภัย |
-| `fm27-skin-ui-engineer` | สร้างสกิน Unity 6 UI Toolkit (`skin.json` + `main.uss`), แก้ปัญหาฟอนต์/สเกล 1080p–4K และตรวจ `CRC Mismatch` ใน `Player.log` |
-| `fm27-research-analyst` | วิจัยแพตช์ใหม่, จัดระดับหลักฐาน (`VERIFIED` → `UNKNOWN`), ป้องกันการปนข้อมูลจาก FM24/FM26 |
+| --- | --- |
+| [`fm27-tactical-engineer`](skills/fm27-tactical-engineer/SKILL.md) | จัด 11 ตัวจริงทั้งตอนมีบอลและไม่มีบอล ตรวจความกว้าง ตัวซ้อนเมื่อเพรส และแนวรับกันสวน |
+| [`fm27-match-engine-analyst`](skills/fm27-match-engine-analyst/SKILL.md) | เทียบ CSV ด้วยผลต่าง xG ต่อ 90 นาที คุณภาพโอกาสยิง และประตูที่เสียท้ายเกม |
+| [`fm27-modding-engineer`](skills/fm27-modding-engineer/SKILL.md) | วางแผนแก้ฐานข้อมูลด้วย Editor ตรวจความเข้ากันได้ของ BepInEx และเตรียมวิธีย้อนกลับ |
+| [`fm27-skin-ui-engineer`](skills/fm27-skin-ui-engineer/SKILL.md) | ตามหาองค์ประกอบหน้าจอจากชื่อคลาส USS และตรวจปัญหาฟอนต์กับการจัดวาง |
+| [`fm27-research-analyst`](skills/fm27-research-analyst/SKILL.md) | ตรวจข้ออ้างเกี่ยวกับแพตช์จากไฟล์เกมและประกาศที่ระบุวันที่ |
+| [`fm27-in-match-adjuster`](skills/fm27-in-match-adjuster/SKILL.md) | ทบทวนคำสั่งรับมือคู่แข่งหลังสลับตำแหน่ง และเช็กการปรับเกมที่รอยืนยัน |
+| [`fm27-set-piece-designer`](skills/fm27-set-piece-designer/SKILL.md) | ออกแบบและทดสอบลูกเตะมุม ฟรีคิก และลูกทุ่มแยกตามพื้นที่ |
+| [`fm27-squad-recruiter`](skills/fm27-squad-recruiter/SKILL.md) | ประเมินความเหมาะกับบทบาท ค่าเหนื่อย และแผนพัฒนาจากทั้งสามช่องซ้อม |
+| [`fm27-crash-triage`](skills/fm27-crash-triage/SKILL.md) | อ่าน log ของ Unity และ BepInEx แยกคำเตือนซ้ำออกจากหลักฐานเกมล่ม |
+| [`fm27-graphics-fixer`](skills/fm27-graphics-fixer/SKILL.md) | ตรวจภาพหาย การจับคู่ ID ซ้ำใน XML และค่า CRC ของ bundle ที่ไม่ตรงกัน |
 
-#### Micro Skills (สกิลเฉพาะจุด ทำงานเร็วและแม่น)
-| สกิล | ใช้ทำอะไร |
-| :--- | :--- |
-| `fm27-in-match-adjuster` | แก้เกมสดระหว่างแข่ง: ความล้าหลังนาที 60, ปิดเกมนำ 1–0, เจาะรถบัส, โดนใบแดง, อุดริมเส้นรั่ว |
-| `fm27-set-piece-designer` | ออกแบบลูกเตะมุม/ฟรีคิก/ทุ่มไกล ตามเกณฑ์ส่วนสูงจริงจาก `tables.fmf` (`≥189 ซม.` / `≥195 ซม.`) |
-| `fm27-squad-recruiter` | คัดตัว/สเก๊าต์แบบ Dual-Phase (IP+OOP), เช็กเมต้าความเร็ว/ส่วนสูง, แผนพัฒนาดาวรุ่ง, เพดานค่าเหนื่อยและกฎลงทะเบียน |
-| `fm27-crash-triage` | แกะ `Player.log`, `com.unity.addressables` และ `BepInEx\LogOutput.log` หาต้นเหตุเกมเด้ง/CRC Mismatch ในรอบเดียว |
-| `fm27-graphics-fixer` | สแกน สำรอง และซ่อม `config.xml` ที่พัง เติม `preload="false"` และตรวจ ID ซ้ำในแพ็กกราฟิก |
+### Round 9 พบอะไรเพิ่ม
 
-### สิ่งที่รวมอยู่ใน Repo
-- **`skills/`**: สกิล FM27 ผ่านการทดสอบ TDD ครบ 10 ตัว (`SKILL.md`)
-- **`rules/`** และ **`AGENTS.md`**: กฎควบคุมคุณภาพ 7 ข้อ (หลักฐานมาก่อน, อ้างอิงเวอร์ชันแพตช์, ความปลอดภัยม็อด ฯลฯ)
-- **`workflows/`**: คู่มือขั้นตอนงานซ้ำ 9 ชุด
-- **`references/`**: เอกสารวิจัยเชิงเทคนิค FM27 `27.2.1` แยกหมวดชัดเจน
-- **`tools/`**: เครื่องมือ Python 3 ไม่ต้องลงแพ็กเกจเสริม 5 ตัว (`audit_fm27_logs.py`, `validate_config_xml.py`, `fm27_mod_guard.py`, `inspect_fm27_assets.py`, `analyze_tactics.py`) + โครงสกิน USS (`uss-skin-starter/`)
+- **คำสั่งรับมือคู่แข่ง** — หน้าจอมีช่องข้อมูลแยกผู้เล่นกับตำแหน่ง แต่ยังไม่ทราบว่าคำสั่งใดมีผลก่อนเมื่อสลับตำแหน่ง (`UNKNOWN`)
+- **การฝึกซ้อม** — 21 จาก 99 แผนหลักมีคาบ Individual Development เฉพาะช่อง Extra จึงควรดูให้ครบสามช่องก่อนสรุปว่าไม่มีคาบพัฒนารายบุคคล
+- **การตรวจหน้าจอเกม** — มีชื่อคลาส 4 ชื่อที่ลงท้ายด้วย `__item--selected` ต้องตรวจชื่อเต็มและองค์ประกอบที่ใช้ หากพบปัญหา bundle ให้เทียบ CRC ใน catalog กับข้อมูลหลังคลายไฟล์และ `Player.log` หลังเข้าแมตช์หรือดูรีเพลย์
 
----
+อ่านวิธีตรวจและข้อจำกัดใน [Round 8](references/game-mechanics/round-08-evidence.md) และ [Round 9](references/game-mechanics/round-09-evidence.md) พร้อม [ทะเบียนแหล่งข้อมูล](references/sources/source-registry.md)
 
-## Disclaimer & License / ข้อสงวนสิทธิ์และสัญญาอนุญาต
-- Unofficial community research & tooling — not affiliated with Sports Interactive or SEGA. / โปรเจกต์วิจัยและเครื่องมือจากชุมชน ไม่มีความเกี่ยวข้องอย่างเป็นทางการกับ Sports Interactive หรือ SEGA
-- No copyrighted game binaries, `.bundle`, `.fmf`, or `.lnc` files are included. / ไม่มีไฟล์เกมหรือไฟล์ม็อดที่มีลิขสิทธิ์รวมอยู่ใน Repo นี้
-- Licensed under the [MIT License](LICENSE).
+### หลักฐานและความปลอดภัย
+
+`VERIFIED` ยืนยันเฉพาะสิ่งที่ตรวจพบ ส่วนระดับอื่นคือ `STRONGLY SUPPORTED`, `EXPERIMENTAL`, `HYPOTHESIS` และ `UNKNOWN` แผนที่ยังไม่ได้ทดลองถือเป็นสมมติฐาน เมื่อเปรียบเทียบให้เปลี่ยนทีละตัวแปรและเก็บอย่างน้อยกลุ่มละ 20 นัด ดู [คู่มือทดสอบ](references/experiments/tactical-testing-framework.md)
+
+เริ่มจากอ่านไฟล์เกมและ Documents เท่านั้น ก่อนแก้ไฟล์จริงต้องได้รับอนุญาต สำรองไฟล์พร้อมวันเวลา และเตรียมวิธีย้อนกลับ ลบข้อมูลส่วนตัวก่อนแชร์ log
+
+อ่าน [กฎ 7 ข้อ](rules/), [คู่มือทำงาน 9 ชุด](workflows/) และ [เครื่องมือ Python 5 ตัวพร้อมตัวอย่าง USS](tools/) โดย [ตัวตรวจไฟล์เกม](tools/skin-inspector/inspect_fm27_assets.py) ใช้ Python 3.14 ขึ้นไปสำหรับคลายข้อมูล Zstandard ส่วนตัวอย่าง USS ยังอยู่ในขั้นทดลอง
+
+โครงการชุมชนอิสระ ไม่มีความเกี่ยวข้องอย่างเป็นทางการกับ Sports Interactive หรือ SEGA และไม่มีไฟล์ไบนารีของเกมรวมอยู่ด้วย [สัญญาอนุญาต MIT](LICENSE)
