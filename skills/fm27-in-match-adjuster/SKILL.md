@@ -8,6 +8,12 @@ description: >-
 
 # FM27 In-Match Adjuster (Micro Skill)
 
+## Round 8 evidence · FM27 27.2.1+2536568 · Unity 6000.3.18f1-custom2
+
+[LOC-10](../../references/game-mechanics/round-08-evidence.md) · VERIFIED source observations only. Record player and position Opposition Instructions (OI) before and after a flank swap. Overlap precedence is UNKNOWN. Test urgency separately at matched minute and score with mentality fixed. The prompt alone cannot establish button effects.
+
+Untested tactics are HYPOTHESIS. Change one variable over at least 20 matches per arm. Report squad CA tier, Tactical Effectiveness, xGD/90, xG/Shot, shots faced inside the box and goals conceded in minutes 70–90.
+
 ## Purpose
 Deliver fast, single-variable live matchday adjustments for FM27 (`27.2.1`) without breaking **Tactical Understanding** or rest defence.
 

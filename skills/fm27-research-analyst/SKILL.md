@@ -8,6 +8,10 @@ description: >-
 
 # FM27 Research Analyst
 
+## Round 8 evidence · FM27 27.2.1+2536568 · Unity 6000.3.18f1-custom2
+
+[LOC-10 / WEB-08](../../references/game-mechanics/round-08-evidence.md) · VERIFIED source observations only. Record archive, entry, decoded byte offset (zero-based), build, date and extraction method. Separate SI staff announcements from replies. A forum mention of 27.2.2 leaves release status UNKNOWN pending an official changelist.
+
 ## Purpose
 Conduct evidence-first FM27 technical research, verify claims across independent sources and local game files, prevent cross-edition contamination, and maintain `<FM27_SKILLS_REPO>` as a living Knowledge Base.
 
@@ -18,10 +22,10 @@ Conduct evidence-first FM27 technical research, verify claims across independent
 
 ## Required Inputs
 1. Research question or target FM27 patch/feature.
-2. Current state of `references/PROGRESS.md` and `KNOWLEDGE-GAPS.md`.
+2. Local research checkpoints if available, otherwise the bundled Round 8 evidence and source registry.
 
 ## Step-by-Step Workflow
-1. **Session Recovery**: Read `README.md`, `PROGRESS.md`, `RESEARCH-ROADMAP.md`, and `KNOWLEDGE-GAPS.md` before starting new work. Never repeat verified work without a patch change or new evidence.
+1. **Session Recovery**: Read README.md, references/sources/source-registry.md and references/game-mechanics/round-08-evidence.md plus any local progress, roadmap and gap files before starting new work. Never repeat verified work without a patch change or new evidence.
 2. **Apply Source Priority Hierarchy**:
    1) Direct local FM27/Editor 27 read-only file, binary & log verification (`VERIFIED`) — use `py tools/skin-inspector\inspect_fm27_assets.py <fmf-toc|fmf-jsb|catalog|skin>` to decode `.fmf` v8 Zstandard archives and SI `.jsb` nibble-tagged binary JSON directly. For UI/match bundle claims, always verify `Player.log` **after entering a live match/replay** (never menu-only launch).
    2) Official SI / Sega documentation & patch notes (`VERIFIED`).
@@ -52,10 +56,7 @@ Conduct evidence-first FM27 technical research, verify claims across independent
 4. **Knowledge Base Files Updated & Remaining Gaps**
 
 ## Reference Files
-- `references/README.md`
-- `references/PROGRESS.md`
-- `references/RESEARCH-ROADMAP.md`
-- `references/KNOWLEDGE-GAPS.md`
+- `README.md`
 - `references/sources\source-registry.md`
 - `references/compatibility\fm27-compatibility-and-versioning.md`
 - `references/game-mechanics\finances-board-ffp-culture.md`

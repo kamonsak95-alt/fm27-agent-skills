@@ -64,6 +64,6 @@
   - `1` **GK**.
 
 ### C. Attacking Throw-In (`ThrowAttackingFlatThrow` / Long Throw) & Free Kicks
-- Use `ThrowAttackingFlatThrow` **only** when the squad has a dedicated `Long Throws` ≥14 taker + ≥2 high-`Jumping Reach` targets; otherwise prefer short recycled possession (`KeepItSimple`) to protect rest defence.
+- **HYPOTHESIS**: Test `ThrowAttackingFlatThrow` when the squad has a dedicated `Long Throws` ≥14 taker + ≥2 high-`Jumping Reach` targets; otherwise prefer short recycled possession (`KeepItSimple`) to protect rest defence.
 - **`FreeKickWideQuiteNearOppGoal` / `FreeKickCornerPosition`**: Mirror attacking corner assignments (keep 2 fastest defenders back — wide FKs cause the highest transition-goal risk in FM).
-- **`FreeKickShootingChance`**: Assign highest `Free Kick Taking` + `Technique` + `Composure`; switch off direct shooting if angle is extreme and player has `<13` Free Kick Taking.
+- **HYPOTHESIS** for `FreeKickShootingChance`: Assign highest `Free Kick Taking` + `Technique` + `Composure`; switch off direct shooting if angle is extreme and player has `<13` Free Kick Taking.

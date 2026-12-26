@@ -8,6 +8,12 @@ description: >-
 
 # FM27 Match Engine Analyst
 
+## Round 8 evidence · FM27 27.2.1+2536568 · Unity 6000.3.18f1-custom2
+
+[LOC-10](../../references/game-mechanics/round-08-evidence.md) · VERIFIED source observations only. Role suitability text at 17013488 and 17013564 describes fit. Trait precedence over PI or TI is UNKNOWN. Compare matched contexts and record actual actions per opportunity before attributing changes to a trait.
+
+Untested tactics are HYPOTHESIS. Change one variable over at least 20 matches per arm. Report squad CA tier, Tactical Effectiveness, xGD/90, xG/Shot, shots faced inside the box and goals conceded in minutes 70–90.
+
 ## Purpose
 Diagnose FM27 (`27.2.x`) match performance, separate Match Engine mechanics from sample variance, interpret Data Hub / CSV match metrics, and evaluate controlled tactical experiments with strict evidence discipline.
 
@@ -55,4 +61,3 @@ Diagnose FM27 (`27.2.x`) match performance, separate Match Engine mechanics from
 - `references/game-mechanics\attributes-and-physical-meta.md`
 - `references/experiments\tactical-testing-framework.md`
 - `tools/tactical-analyzer\analyze_tactics.py`
-- `references/testing\tactical-testing-framework.md`

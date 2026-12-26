@@ -8,6 +8,10 @@ description: >-
 
 # FM27 Skin & UI Engineer
 
+## Round 8 evidence · FM27 27.2.1+2536568 · Unity 6000.3.18f1-custom2
+
+[LOC-12](../../references/game-mechanics/round-08-evidence.md) · VERIFIED source observations only. Treat raw strings at 94025 and 116530 as fragments. Resolve the full selector and token in a deserialized StyleSheet and match its VisualTreeAsset before suggesting USS. UXML binding and loose main.uss loading remain UNKNOWN. Verify match UI after a match or replay.
+
 ## Purpose
 Build, style, and troubleshoot Football Manager 27 (`27.2.1`) skins and UI modifications using FM27's verified **Unity 6 UI Toolkit (`UIElements`, `UIDocument`, `PanelSettings`, `ThemeStyleSheet`)** architecture.
 
@@ -24,7 +28,7 @@ Build, style, and troubleshoot Football Manager 27 (`27.2.1`) skins and UI modif
 ## Step-by-Step Workflow
 1. **Reject Legacy FM24 XML Panel Assumptions**: FM27 does **NOT** use FM24's loose `.xml` panel skinning engine. FM27 compiles stock UXML/USS into Unity Addressables `.bundle` archives (`ui-visualtreeassets`, `ui-styles`, `ui-fonts`, `ui-icons`) backed by `UnityEngine.UIElementsModule.dll`, `FM.UI.dll` (`GameUISkinManager`, `*StylesheetConfig`), and `SI.UI.dll` (`StylesheetManager`, `PanelLayerSettings`, `AsyncUIPanel`). *(Note: `SIShared.Skinning.dll` is **3D skeletal bone skinning**, NOT UI skinning!)*
 2. **Select the Safe Skinning Tier**:
-   - **Tier A (Recommended — Visual Theming)**: Plain USS skin in `Documents\Sports Interactive\Football Manager 27\skins\<SkinName>\` using modular layout: `skin.json`, `main.uss`, `theme.uss`, `styles/fm-contracts.uss` (maps native FM variables), `styles/fm-defaults.uss`, component `.uss` files, and `custom.uss` loaded last (starter template: `tools/uss-skin-starter\`). Zero stock bundle modification.
+   - **Tier A (EXPERIMENTAL)**: Prototype modular USS offline. Verify the loader before recommending a deployment path.
    - **Tier B (Runtime Layout / Custom Overlays)**: Use a BepInEx 6 IL2CPP plugin hooking `SI.UI.StylesheetManager` (`SetAdditionalStyleSheets`, `ApplyStyleSheets`) or `RulesBasedStyleSheetConfigBase` subclasses — always guard IL2CPP null pointers and run `VisualElement` mutations strictly on the Unity main thread (`AccessViolationException` risk).
    - **Never overwrite stock `ui-*.bundle` files** without accounting for `catalog.bin` little-endian CRC32 verification (causes `CRC Mismatch` and font/UI failures; static SDF fallback fonts log `Advanced text system cannot use static font asset ... as fallback`). **Font Atlas Side-Effect (`VERIFIED`)**: Replacing stock `ui-fonts_assets_production.bundle` with a custom Latin+Thai SDF atlas drops Greek (`Ελληνικά`) and Cyrillic (`Русский`) glyphs (2 blank rows in language dropdown), while CJK/Arabic retain separate fallback bundles.
 3. **Author Valid Unity USS**:

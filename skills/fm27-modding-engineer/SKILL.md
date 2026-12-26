@@ -8,6 +8,10 @@ description: >-
 
 # FM27 Modding Engineer
 
+## Round 8 evidence · FM27 27.2.1+2536568 · Unity 6000.3.18f1-custom2
+
+[LOC-12](../../references/game-mechanics/round-08-evidence.md) · VERIFIED source observations only. For IL2CPP, verify types and members on this build. Skip automation on type failure, condition -1 outside the plugin range or fatigue timeout. Log the missing field and retry count. Never substitute zero or issue training changes with incomplete data.
+
 ## Purpose
 Develop, validate, debug, and maintain Football Manager 27 (`27.2.1`, Unity `6000.3.18f1-custom2`, Editor `27.2.1+2536568`) mods safely across Database, Graphics, and BepInEx IL2CPP layers without corrupting live installations.
 
@@ -66,7 +70,6 @@ Develop, validate, debug, and maintain Football Manager 27 (`27.2.1`, Unity `600
 - `references/modding\fm27-interop-api-surface.md`
 - `references/testing\fm27-mod-testing-and-debugging.md`
 - `references/testing\fm27-mod-testing-and-debugging.md`
-- `references/testing\tactical-testing-framework.md`
 - `tools/mod-tools\fm27_mod_guard.py`
 - `tools/skin-inspector\inspect_fm27_assets.py`
 - `tools/mod-health-auditor\audit_fm27_logs.py`

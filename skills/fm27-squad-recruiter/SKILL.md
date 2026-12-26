@@ -7,6 +7,10 @@ description: >-
 
 # FM27 Squad Recruiter (Micro Skill)
 
+## Round 8 evidence · FM27 27.2.1+2536568 · Unity 6000.3.18f1-custom2
+
+[LOC-10 / LOC-11](../../references/game-mechanics/round-08-evidence.md) · VERIFIED source observations only. Check the team schedule for an Individual session before promising additional focus work beyond position and role. Exact mapping to Individual Development is UNKNOWN. Review mixed positive and negative mentoring effects monthly. Avoid forecasting CA gains from raw session values.
+
 ## Purpose
 Evaluate FM27 (`27.2.1`) transfer targets, squad depth, and contracts using verified physical/height thresholds, dual-phase IP+OOP role fit, and sustainable wage-tier rules.
 

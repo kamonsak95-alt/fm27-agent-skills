@@ -7,6 +7,10 @@ description: >-
 
 # FM27 Crash Triage (Micro Skill)
 
+## Round 8 evidence · FM27 27.2.1+2536568 · Unity 6000.3.18f1-custom2
+
+[LOC-12](../../references/game-mechanics/round-08-evidence.md) · VERIFIED source observations only. Correlate HarmonyX ReflectionTypeLoadException, CRC Mismatch and the fatal stack by session, timestamp and reproduction step. Without a causal trace, report separate symptoms and UNKNOWN cause.
+
 ## Purpose
 Pinpoint the exact root cause of an FM27 (`27.2.1`, Unity `6000.3.18f1-custom2`) crash, freeze, or missing asset in one pass using verified runtime logs — never guess before reading logs.
 

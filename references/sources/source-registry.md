@@ -37,3 +37,11 @@ Every external and local source used across the FM27 Research Lab is cataloged h
 | COM-06 | FM27 Finances/FFP, Media/Team Talks, Medical/Injuries, Data Hub & NewGen Youth Ratings | FM Portugal, FM Tweak, FMScout, SortitoutSI, Reddit (`r/footballmanagergames`), Steam Community | FM27 `27.2.x` | `STRONGLY SUPPORTED` |
 | COM-07 | FM27 `27.2.x` Meta Formations, Player Traits Override, Known Bugs & Open-Source Tools (`FMMatchLens`, `FMLibreEditor`, `fmsave`, `FM27AutoReadMessages`) | FM-Arena, FMScout, Reddit (`r/footballmanagergames`), SI Forums, GitHub (`FM Dugout` / BepInEx IL2CPP repos) | FM27 `27.2.x` | `EXPERIMENTAL` / `STRONGLY SUPPORTED` |
 | COM-06 | FM-Arena FM27 Attribute & Pre-Match Roll Tests | `fm-arena.com` ("FM27 New Player Attribute Test", "FM27 match engine: what we know so far", Work Rate/Pressure/Consistency studies) | FM27 | `EXPERIMENTAL` (isolated simulations, not official SI code) |
+
+## Round 8 • 2026-12-26 • FM27 27.2.1+2536568 • Unity 6000.3.18f1-custom2
+
+- LOC-10 VERIFIED • LOC-01/data/game_simulation/languages.fmf → english.ltc • inspector TOC + decoded offsets, text only.
+- LOC-11 VERIFIED • LOC-01/data/game_simulation/training.fmf → training_sessions.jsb • inspector fmf-jsb, raw fields only.
+- LOC-12 VERIFIED • LOC-01/fm_Data/StreamingAssets/aa/StandaloneWindows64/ui-styles_assets_default.bundle raw fragments + LOC-03/05/08 snapshot. Runtime selectors and post-match status UNKNOWN.
+- WEB-08 VERIFIED [SI 27.2.1](https://community.sports-interactive.com/forums/topic/614023-fm27-update-2721-changelist/) • [forum reply](https://community.sports-interactive.com/forums/topic/613933-details-on-upcoming-minor-fm27-update/) 27.2.2 HYPOTHESIS only. Later release UNKNOWN.
+- [Methods and limitations](../game-mechanics/round-08-evidence.md)

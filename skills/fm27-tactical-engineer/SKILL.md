@@ -8,6 +8,12 @@ description: >-
 
 # FM27 Tactical Engineer
 
+## Round 8 evidence · FM27 27.2.1+2536568 · Unity 6000.3.18f1-custom2
+
+[LOC-10](../../references/game-mechanics/round-08-evidence.md) · VERIFIED source observations only. Check each trait against player and team instructions (PI/TI) across the entire IP/OOP XI. For Cuts Inside From Both Wings identify who holds width and who covers after loss. Check half-space, stopper cover, pressing cover, outlets and rest defence. Trait precedence is UNKNOWN.
+
+Untested tactics are HYPOTHESIS. Change one variable over at least 20 matches per arm. Report squad CA tier, Tactical Effectiveness, xGD/90, xG/Shot, shots faced inside the box and goals conceded in minutes 70–90.
+
 ## Purpose
 Engineer, audit, and optimize Football Manager 27 (`27.2.x`) dual-phase tactics using verified IP/OOP mechanics, role compatibility invariants, Tactical Effectiveness management, and controlled match validation.
 
@@ -23,7 +29,7 @@ Engineer, audit, and optimize Football Manager 27 (`27.2.x`) dual-phase tactics 
 
 ## Step-by-Step Workflow
 1. **Verify Dual-Phase Context**: FM27 has **no legacy Defend/Support/Attack UI duties** — every slot has an independent **IP role** (**40 active IP roles** in `simatch.fmf/generated_tactical_complexity_constants.jsb`; `FM.UI.InPossessionRole` holds 50 non-duty enums incl. 10 legacy/unmapped: `NoNonsenseFullBack`, `BallWinningMidfielder`, `Anchor`, `Enganche`, `Regista`, `Mezzala`, `SegundoVolante`, `DefensiveWinger`, `WideTargetForward`, `CompleteForward`) and **OOP role** (**28 specialized + 11 base = 39**; `english.ltc` shows `0` hits for `Raumdeuter`/`Carrilero`/`Shadow Striker`/`Advanced Forward`/`Pressing Forward`/`Inverted Winger`). Tactics export as `.fmf` (v8 Zstandard) in `Documents\Sports Interactive\Football Manager 27\tactics\`.
-2. **Audit Squad Fit (IP + OOP) & Player Traits**: Check Key & Preferable attributes for BOTH phases. Flag high-IP / low-OOP mismatches (e.g., creative winger with low Stamina/Work Rate in a high press) and **conflicting Player Traits** (*Shoots From Distance*, *Dwells On Ball*, *Stops Play* — override tactical instructions more noticeably in `27.2.x` and can stall build-up). Note `27.2.x` batch-simulation meta (`EXPERIMENTAL`): 3-at-the-back shapes (`3-4-2-1`/`3-4-3` morphing to back-5 OOP) sit atop community leaderboards alongside balanced `4-2-3-1`.
+2. **Audit Squad Fit (IP + OOP) & Player Traits**: Check Key & Preferable attributes for BOTH phases. Flag high-IP / low-OOP mismatches (e.g., creative winger with low Stamina/Work Rate in a high press) and **conflicting Player Traits** (*Shoots From Distance*, *Dwells On Ball*, *Stops Play* — possible build-up conflicts, HYPOTHESIS). Note `27.2.x` batch-simulation meta (`EXPERIMENTAL`): 3-at-the-back shapes (`3-4-2-1`/`3-4-3` morphing to back-5 OOP) sit atop community leaderboards alongside balanced `4-2-3-1`.
 3. **Design/Audit the 5 System Invariants**:
    - **Flank Width + Half-Space**: `InsideWingBack` (`IWB`) requires a touchline `Winger`; `InsideForward` / `WideForward` requires an overlapping `AdvancedWingBack`/`WingBack` or drifting CM.
    - **Stopper–Cover Balance**: Pair `Stopping Centre-Back` with `Covering Centre-Back` (or `Dropping DM`).
@@ -60,4 +66,3 @@ Engineer, audit, and optimize Football Manager 27 (`27.2.x`) dual-phase tactics 
 - `references/experiments\tactical-testing-framework.md`
 - `references/player-development\fm27-player-development-and-training.md`
 - `references/game-mechanics\attributes-and-physical-meta.md`
-- `references/testing\tactical-testing-framework.md`

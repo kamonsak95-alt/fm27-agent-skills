@@ -35,7 +35,7 @@ No Theme Style Sheet set to PanelSettings NavigationLayerSettings, UI will not r
 1. `fm_Data\StreamingAssets\aa\catalog.bin` stores strict **little-endian uint32 CRC32** hashes (e.g., `\xc4\x96\x96j` = `0x6a9696c4`; `\xfb;\xee\x95` = `0x95ee3bfb`) checked via `Force.Crc32` / Unity Addressables (`SIAssetBundleProvider`).
 2. Blindly replacing a stock `.bundle` (e.g., Thai font mod replacing `ui-fonts_assets_production.bundle` or match UI mod replacing `matchvisualtreeassetpreload.bundle`) **silently fails to load** and logs `CRC Mismatch` in `Player.log`, breaking fonts or layouts! Static SDF fonts also trigger `Advanced text system cannot use static font asset ... as fallback`.
 3. Safe approaches for UI/Skin modding:
-   - **Approach A (Recommended for styling/theming)**: Plain USS skins in `Documents\Sports Interactive\Football Manager 27\skins\<SkinName>\` (`skin.json` + `main.uss` importing `theme.uss` / `custom.uss`), selected via *Preferences > Skin*. Zero bundle tampering.
+   - **Approach A (EXPERIMENTAL)**: Treat the modular USS layout below as a prototype. Loose stylesheet loading is UNKNOWN on this build. See [Round 8, LOC-12](../game-mechanics/round-08-evidence.md).
    - **Approach B (Advanced layout/injection)**: Use a **BepInEx IL2CPP** plugin hooking **`SI.UI.StylesheetManager`** (`SetAdditionalStyleSheets`, `ApplyStyleSheets`) or `RulesBasedStyleSheetConfigBase` subclasses (`PanelDrivenStylesheetConfig`, `BindingDrivenStylesheetConfig`, etc.) — see [fm27-interop-api-surface.md](file:///modding/fm27-interop-api-surface.md). Never overwrite stock bundles without a verified backup and catalog CRC handling.
 
 ---

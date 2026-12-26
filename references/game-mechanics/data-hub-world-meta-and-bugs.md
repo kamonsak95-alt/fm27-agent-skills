@@ -33,7 +33,7 @@ Always evaluate Data Hub visualizations in **3–5 match blocks** (minimum 10–
   1. **3-at-the-back (`3-4-2-1` / `3-4-3` morphing to back-5 OOP)**: Top statistical overperformer in massive batch simulations due to central overload IP + 5-back stability OOP.
   2. **`4-2-3-1`**: Most flexible all-rounder for standard squads.
   3. **`4-2-4` / Aggressive `4-3-3`**: High goal output, but heavily gated by `Stamina`/`Work Rate` under `27.2.x` fatigue decay.
-- **Player Traits Override Warning (Reddit `27.2.x` consensus)**: Conflicting Player Traits (e.g., *Shoots From Distance*, *Dwells On Ball*, *Stops Play*) override tactical instructions more severely in FM27 and can stall build-up — audit player traits when a balanced tactic inexplicably breaks down.
+- **HYPOTHESIS**: Conflicting traits may stall build-up. Precedence over instructions is UNKNOWN. See [Round 8, LOC-10](round-08-evidence.md).
 
 ---
 
