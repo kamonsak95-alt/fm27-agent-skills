@@ -8,6 +8,12 @@ description: >-
 
 # FM27 In-Match Adjuster (Micro Skill)
 
+## Round 11 · FM27 PC 27.2.1+2536568 · Unity 6000.3.18f1-custom2
+
+When mentality changes, capture the displayed team Trigger Press setting and any Always/Never opposition overrides separately. For Swap Wings plus Exploit The Width, log two interventions. Attribute neither effect in isolation. [VERIFIED source observations](../../references/game-mechanics/round-11-evidence.md#in-match-adjuster). Save-specific effects remain UNKNOWN.
+
+## Round 10 · FM27 27.2.1+2536568 · Unity 6000.3.18f1-custom2
+
 ## Round 10 · FM27 27.2.1+2536568 · Unity 6000.3.18f1-custom2
 
 Track marking, pressing, tackling and foot separately. Distinguish a player marking assignment from OI. Inspect what urgency actually changed and whether it was confirmed after a goal. [Evidence](../../references/tactics/round-10-experiments.md) · [Local fields](../../references/game-mechanics/round-10-evidence.md)

@@ -7,6 +7,12 @@ description: >-
 
 # FM27 Crash Triage (Micro Skill)
 
+## Round 11 · FM27 PC 27.2.1+2536568 · Unity 6000.3.18f1-custom2
+
+Group CRC events by bundle and supplied/calculated pair within one session. Report rejection separately from process termination. Verify replay context and subsequent logs before claiming a match crash. Keep both originals untouched. [VERIFIED source observations](../../references/game-mechanics/round-11-evidence.md#crash-triage). Save-specific effects remain UNKNOWN.
+
+## Round 10 · FM27 27.2.1+2536568 · Unity 6000.3.18f1-custom2
+
 ## Round 10 · FM27 27.2.1+2536568 · Unity 6000.3.18f1-custom2
 
 Locate the active LogOutput.log or LogOutput.txt by session and timestamp. Report missing match coverage separately from a clean replay. Preserve security settings and require the fatal trace before assigning cause. [Evidence](../../references/game-mechanics/round-10-evidence.md)

@@ -8,6 +8,12 @@ description: >-
 
 # FM27 Tactical Engineer
 
+## Round 11 · FM27 PC 27.2.1+2536568 · Unity 6000.3.18f1-custom2
+
+Distinguish adding an inside/outside pressing trap from removing it. Check player familiarity separately. Forcing outside is not implied by removing inside. Recheck the far-side cover in the full XI. [VERIFIED source observations](../../references/game-mechanics/round-11-evidence.md#tactical-engineer). Save-specific effects remain UNKNOWN.
+
+## Round 10 · FM27 27.2.1+2536568 · Unity 6000.3.18f1-custom2
+
 ## Round 10 · FM27 27.2.1+2536568 · Unity 6000.3.18f1-custom2
 
 Use the paired trait reasons in R10-L1. For a right winger cutting in, compare left foot, carrying and delivery, then name both width provider and covering player. Test one change. [Evidence](../../references/tactics/round-10-experiments.md) · [Local fields](../../references/game-mechanics/round-10-evidence.md)

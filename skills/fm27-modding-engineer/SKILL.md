@@ -8,6 +8,12 @@ description: >-
 
 # FM27 Modding Engineer
 
+## Round 11 · FM27 PC 27.2.1+2536568 · Unity 6000.3.18f1-custom2
+
+In an isolated Editor copy, remove only the relevant record change, save under a new name, reload both database and saved editor data, and compare the record and unrelated changes against baseline. Preserve the original. [VERIFIED source observations](../../references/game-mechanics/round-11-evidence.md#modding-engineer). Save-specific effects remain UNKNOWN.
+
+## Round 10 · FM27 27.2.1+2536568 · Unity 6000.3.18f1-custom2
+
 ## Round 10 · FM27 27.2.1+2536568 · Unity 6000.3.18f1-custom2
 
 Separate executable, database and save versions. Compare archive entries across builds. For rule changes consult fm27-editor-specialist and test isolated season boundaries. [Evidence](../../references/game-mechanics/round-10-evidence.md)

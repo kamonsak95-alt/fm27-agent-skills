@@ -8,6 +8,12 @@ description: >-
 
 # FM27 Match Engine Analyst
 
+## Round 11 · FM27 PC 27.2.1+2536568 · Unity 6000.3.18f1-custom2
+
+Separate xG per shot, non-penalty xG and keeper goals prevented per 90. For pooled shot quality divide total matching xG by total matching attempts. Report zero attempts as undefined and flag unknown penalty inclusion. [VERIFIED source observations](../../references/game-mechanics/round-11-evidence.md#match-engine-analyst). Save-specific effects remain UNKNOWN.
+
+## Round 10 · FM27 27.2.1+2536568 · Unity 6000.3.18f1-custom2
+
 ## Round 10 · FM27 27.2.1+2536568 · Unity 6000.3.18f1-custom2
 
 Keep test environment, patch and TTS version separate. Use total minutes for rates and total shots for shot quality. Missing observations are UNKNOWN. Compare equal cohorts, never infer causal effects from leaderboards. [Evidence](../../references/tactics/round-10-experiments.md) · [Local fields](../../references/game-mechanics/round-10-evidence.md)

@@ -8,6 +8,12 @@ description: >-
 
 # FM27 Set Piece Designer (Micro Skill)
 
+## Round 11 · FM27 PC 27.2.1+2536568 · Unity 6000.3.18f1-custom2
+
+Preview delivery from both sides. Record the staff owner of taker priorities, first eligible taker and next available deputy. Recheck the preview with that deputy before attributing changes to the routine. [VERIFIED source observations](../../references/game-mechanics/round-11-evidence.md#set-piece-designer). Save-specific effects remain UNKNOWN.
+
+## Round 10 · FM27 27.2.1+2536568 · Unity 6000.3.18f1-custom2
+
 ## Round 10 · FM27 27.2.1+2536568 · Unity 6000.3.18f1-custom2
 
 Check shooting-range, wide and deep free kicks separately. Staff suggestion timing in R10-L2 is not a cooldown. Count goals per delivery by restart type and compare like zones. [Evidence](../../references/tactics/round-10-experiments.md) · [Local fields](../../references/game-mechanics/round-10-evidence.md)

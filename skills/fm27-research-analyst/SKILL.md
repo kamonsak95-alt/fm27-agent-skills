@@ -8,6 +8,12 @@ description: >-
 
 # FM27 Research Analyst
 
+## Round 11 · FM27 PC 27.2.1+2536568 · Unity 6000.3.18f1-custom2
+
+Record build, decoded language hash and offset. Check indexed announcements against accessible originals. Count repeated localization strings and translated announcements once. Re-extract changed payloads before reusing offsets. [VERIFIED source observations](../../references/game-mechanics/round-11-evidence.md#research-analyst). Save-specific effects remain UNKNOWN.
+
+## Round 10 · FM27 27.2.1+2536568 · Unity 6000.3.18f1-custom2
+
 ## Round 10 · FM27 27.2.1+2536568 · Unity 6000.3.18f1-custom2
 
 Compare announcement and rollout dates against the timestamp and author of each claim. Use R10-O1–O3 for patch scope. Recheck changed archive entries independently before carrying a finding forward. [Evidence](../../references/game-mechanics/round-10-official.md) · [Local fields](../../references/game-mechanics/round-10-evidence.md)

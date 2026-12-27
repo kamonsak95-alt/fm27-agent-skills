@@ -5,6 +5,12 @@ description: Use when negotiating FM27 purchases, sales, loans, contract clauses
 
 # Transfers and contracts
 
+## Round 11 · FM27 PC 27.2.1+2536568 · Unity 6000.3.18f1-custom2
+
+Model six- and twelve-month instalments separately. Confirm first due date. Separate a threshold fee from a capped per-league-appearance fee. For the latter use rate ? min(eligible appearances, cap) only if the terms match. [VERIFIED source observations](../../references/game-mechanics/round-11-evidence.md#transfer-negotiator). Save-specific effects remain UNKNOWN.
+
+## Round 10 · FM27 27.2.1+2536568 · Unity 6000.3.18f1-custom2
+
 ## Round 10 · FM27 27.2.1+2536568 · Unity 6000.3.18f1-custom2
 
 1. Confirm buying or selling, currency, period, budget and player role. Separate value, asking price, estimated wage range and written offer.

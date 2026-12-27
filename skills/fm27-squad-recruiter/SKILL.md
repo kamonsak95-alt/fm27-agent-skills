@@ -7,6 +7,12 @@ description: >-
 
 # FM27 Squad Recruiter (Micro Skill)
 
+## Round 11 · FM27 PC 27.2.1+2536568 · Unity 6000.3.18f1-custom2
+
+Before increasing report refresh frequency, check the budget for packages and trips outside scouting range. Record report date and next decision deadline. Two identical warnings do not establish two charges. [VERIFIED source observations](../../references/game-mechanics/round-11-evidence.md#squad-recruiter). Save-specific effects remain UNKNOWN.
+
+## Round 10 · FM27 27.2.1+2536568 · Unity 6000.3.18f1-custom2
+
 ## Round 10 · FM27 27.2.1+2536568 · Unity 6000.3.18f1-custom2
 
 Preserve case in filter IDs. Pcab and Ppab are scouting assessments, PCAB and PPAB are hidden fields. Compare both phases and separate signing eligibility, permit and competition list checks. [Evidence](../../references/game-mechanics/round-10-evidence.md)

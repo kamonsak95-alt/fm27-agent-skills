@@ -5,6 +5,12 @@ description: Use when checking FM27 Editor competition rules, squad lists, eligi
 
 # Editor and registration rules
 
+## Round 11 · FM27 PC 27.2.1+2536568 · Unity 6000.3.18f1-custom2
+
+Test registration with a domestic and foreign full-time player separately. Read the competition-specific cap and filing date. A completed signing alone cannot establish eligibility. Never substitute a number for a template placeholder. [VERIFIED source observations](../../references/game-mechanics/round-11-evidence.md#editor-specialist). Save-specific effects remain UNKNOWN.
+
+## Round 10 · FM27 27.2.1+2536568 · Unity 6000.3.18f1-custom2
+
 ## Round 10 · FM27 27.2.1+2536568 · Unity 6000.3.18f1-custom2
 
 1. Read game build, Editor product version, selected database and save start date separately. Identify competition, season, rule index and any custom editor files.

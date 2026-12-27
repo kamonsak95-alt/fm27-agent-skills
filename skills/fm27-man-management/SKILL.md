@@ -5,6 +5,12 @@ description: Use when handling FM27 player unhappiness, promises, team talks, hi
 
 # Dressing room and promises
 
+## Round 11 · FM27 PC 27.2.1+2536568 · Unity 6000.3.18f1-custom2
+
+Separate a future playing-time pathway from current minutes and a registration promise. Capture promised tier, competition and next window. Verify actual registration before treating the commitment as met. [VERIFIED source observations](../../references/game-mechanics/round-11-evidence.md#man-management). Save-specific effects remain UNKNOWN.
+
+## Round 10 · FM27 27.2.1+2536568 · Unity 6000.3.18f1-custom2
+
 ## Round 10 · FM27 27.2.1+2536568 · Unity 6000.3.18f1-custom2
 
 1. Separate agreed and actual playing time, expected next five matches, pathway, promises and targets. Check injury, loan position and role, social group and leadership status.

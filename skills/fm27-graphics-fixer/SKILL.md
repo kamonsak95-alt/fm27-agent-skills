@@ -8,6 +8,12 @@ description: >-
 
 # FM27 Graphics Fixer (Micro Skill)
 
+## Round 11 · FM27 PC 27.2.1+2536568 · Unity 6000.3.18f1-custom2
+
+Resolve source stems relative to each XML. Compare full targets including club versus team, logo versus kit_textures and home/away suffix. Do not merge records by numeric ID alone. Check actual file and case before diagnosis. [VERIFIED source observations](../../references/game-mechanics/round-11-evidence.md#graphics-fixer). Save-specific effects remain UNKNOWN.
+
+## Round 10 · FM27 27.2.1+2536568 · Unity 6000.3.18f1-custom2
+
 ## Round 10 · FM27 27.2.1+2536568 · Unity 6000.3.18f1-custom2
 
 Classify duplicate targets within one XML versus across packs. The validator checks sibling stems only. Resolve nested paths manually and treat winner order as UNKNOWN. [Evidence](../../references/game-mechanics/round-10-evidence.md)
