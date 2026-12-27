@@ -5,6 +5,10 @@ description: Use when handling FM27 player unhappiness, promises, team talks, hi
 
 # Dressing room and promises
 
+## Round 12 · FM27 PC 27.2.1+2536568 · Unity 6000.3.18f1-custom2
+
+Record mentoring reports by player, date, polarity and effect type. Simultaneous mixed effects and effect sizes remain UNKNOWN (R12-L2). [Evidence and limits](../../references/game-mechanics/round-12-evidence.md)
+
 ## Round 11 · FM27 PC 27.2.1+2536568 · Unity 6000.3.18f1-custom2
 
 Separate a future playing-time pathway from current minutes and a registration promise. Capture promised tier, competition and next window. Verify actual registration before treating the commitment as met. [VERIFIED source observations](../../references/game-mechanics/round-11-evidence.md#man-management). Save-specific effects remain UNKNOWN.

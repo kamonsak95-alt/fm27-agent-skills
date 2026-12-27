@@ -8,6 +8,10 @@ description: >-
 
 # FM27 In-Match Adjuster (Micro Skill)
 
+## Round 12 · FM27 PC 27.2.1+2536568 · Unity 6000.3.18f1-custom2
+
+Record pending and active Tactical Tweak states and confirmation time separately from goals, dismissals and substitutions. Post-event persistence is UNKNOWN (R12-L1). [Evidence and limits](../../references/game-mechanics/round-12-evidence.md)
+
 ## Round 11 · FM27 PC 27.2.1+2536568 · Unity 6000.3.18f1-custom2
 
 When mentality changes, capture the displayed team Trigger Press setting and any Always/Never opposition overrides separately. For Swap Wings plus Exploit The Width, log two interventions. Attribute neither effect in isolation. [VERIFIED source observations](../../references/game-mechanics/round-11-evidence.md#in-match-adjuster). Save-specific effects remain UNKNOWN.

@@ -8,6 +8,10 @@ description: >-
 
 # FM27 Set Piece Designer (Micro Skill)
 
+## Round 12 · FM27 PC 27.2.1+2536568 · Unity 6000.3.18f1-custom2
+
+Separate delivery target, attacking movement and standing position. Compare near-post and far-post corners under the matched protocol. Label untested effects HYPOTHESIS (R12-L3). [Evidence and limits](../../references/game-mechanics/round-12-evidence.md)
+
 ## Round 11 · FM27 PC 27.2.1+2536568 · Unity 6000.3.18f1-custom2
 
 Preview delivery from both sides. Record the staff owner of taker priorities, first eligible taker and next available deputy. Recheck the preview with that deputy before attributing changes to the routine. [VERIFIED source observations](../../references/game-mechanics/round-11-evidence.md#set-piece-designer). Save-specific effects remain UNKNOWN.

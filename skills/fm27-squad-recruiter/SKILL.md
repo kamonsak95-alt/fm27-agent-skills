@@ -7,6 +7,10 @@ description: >-
 
 # FM27 Squad Recruiter (Micro Skill)
 
+## Round 12 · FM27 PC 27.2.1+2536568 · Unity 6000.3.18f1-custom2
+
+Assess taker and receiving roles separately. In a delivery-target A/B test keep the taker fixed. Record forced changes to the receiver or routine (R12-L3). [Evidence and limits](../../references/game-mechanics/round-12-evidence.md)
+
 ## Round 11 · FM27 PC 27.2.1+2536568 · Unity 6000.3.18f1-custom2
 
 Before increasing report refresh frequency, check the budget for packages and trips outside scouting range. Record report date and next decision deadline. Two identical warnings do not establish two charges. [VERIFIED source observations](../../references/game-mechanics/round-11-evidence.md#squad-recruiter). Save-specific effects remain UNKNOWN.

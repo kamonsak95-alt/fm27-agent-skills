@@ -8,6 +8,10 @@ description: >-
 
 # FM27 Skin & UI Engineer
 
+## Round 12 · FM27 PC 27.2.1+2536568 · Unity 6000.3.18f1-custom2
+
+Capture the visible pending or active state and the confirmation sequence before describing live UI behavior. Localization labels alone leave runtime state UNKNOWN (R12-L1). [Evidence and limits](../../references/game-mechanics/round-12-evidence.md)
+
 ## Round 11 · FM27 PC 27.2.1+2536568 · Unity 6000.3.18f1-custom2
 
 For missing Thai glyphs first distinguish a rejected bundle from a loaded font. Test a base character plus above/below marks and tone marks. Inspect local then global fallback and compare clipping at two scales. Preserve the Thai font. [VERIFIED source observations](../../references/game-mechanics/round-11-evidence.md#skin-ui-engineer). Save-specific effects remain UNKNOWN.

@@ -8,6 +8,10 @@ description: >-
 
 # FM27 Research Analyst
 
+## Round 12 · FM27 PC 27.2.1+2536568 · Unity 6000.3.18f1-custom2
+
+Record the build, decoded hash and zero-based offsets. Separate localization, JSB fields, TOC entries and controlled A/B outcomes. Keep unobserved precedence and effects UNKNOWN (R12-L1/L2/L3/J1/T1). [Evidence and limits](../../references/game-mechanics/round-12-evidence.md)
+
 ## Round 11 · FM27 PC 27.2.1+2536568 · Unity 6000.3.18f1-custom2
 
 Record build, decoded language hash and offset. Check indexed announcements against accessible originals. Count repeated localization strings and translated announcements once. Re-extract changed payloads before reusing offsets. [VERIFIED source observations](../../references/game-mechanics/round-11-evidence.md#research-analyst). Save-specific effects remain UNKNOWN.

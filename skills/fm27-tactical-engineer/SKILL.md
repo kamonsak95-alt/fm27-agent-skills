@@ -8,6 +8,10 @@ description: >-
 
 # FM27 Tactical Engineer
 
+## Round 12 · FM27 PC 27.2.1+2536568 · Unity 6000.3.18f1-custom2
+
+Record opponent IP/OOP slots and both occupants before and after a swap. Treat player-versus-position OI precedence as UNKNOWN pending controlled observation (R12-L1). [Evidence and limits](../../references/game-mechanics/round-12-evidence.md)
+
 ## Round 11 · FM27 PC 27.2.1+2536568 · Unity 6000.3.18f1-custom2
 
 Distinguish adding an inside/outside pressing trap from removing it. Check player familiarity separately. Forcing outside is not implied by removing inside. Recheck the far-side cover in the full XI. [VERIFIED source observations](../../references/game-mechanics/round-11-evidence.md#tactical-engineer). Save-specific effects remain UNKNOWN.

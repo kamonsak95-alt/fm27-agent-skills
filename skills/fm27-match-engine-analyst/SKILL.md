@@ -8,6 +8,10 @@ description: >-
 
 # FM27 Match Engine Analyst
 
+## Round 12 · FM27 PC 27.2.1+2536568 · Unity 6000.3.18f1-custom2
+
+Report xG/Shot, xG per restart, shots per restart and missing xG counts. Use N/A for xG/Shot with zero eligible shots. Treat the free-kick model TOC entries as file evidence only (R12-T1). [Evidence and limits](../../references/game-mechanics/round-12-evidence.md)
+
 ## Round 11 · FM27 PC 27.2.1+2536568 · Unity 6000.3.18f1-custom2
 
 Separate xG per shot, non-penalty xG and keeper goals prevented per 90. For pooled shot quality divide total matching xG by total matching attempts. Report zero attempts as undefined and flag unknown penalty inclusion. [VERIFIED source observations](../../references/game-mechanics/round-11-evidence.md#match-engine-analyst). Save-specific effects remain UNKNOWN.

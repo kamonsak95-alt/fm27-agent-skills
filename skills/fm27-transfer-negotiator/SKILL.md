@@ -5,6 +5,10 @@ description: Use when negotiating FM27 purchases, sales, loans, contract clauses
 
 # Transfers and contracts
 
+## Round 12 · FM27 PC 27.2.1+2536568 · Unity 6000.3.18f1-custom2
+
+Treat the focus ceiling message as a training observation. PA and any valuation implication remain UNKNOWN without separate evidence (R12-L2). [Evidence and limits](../../references/game-mechanics/round-12-evidence.md)
+
 ## Round 11 · FM27 PC 27.2.1+2536568 · Unity 6000.3.18f1-custom2
 
 Model six- and twelve-month instalments separately. Confirm first due date. Separate a threshold fee from a capped per-league-appearance fee. For the latter use rate ? min(eligible appearances, cap) only if the terms match. [VERIFIED source observations](../../references/game-mechanics/round-11-evidence.md#transfer-negotiator). Save-specific effects remain UNKNOWN.
