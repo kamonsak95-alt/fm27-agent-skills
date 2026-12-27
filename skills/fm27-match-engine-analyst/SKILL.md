@@ -8,6 +8,12 @@ description: >-
 
 # FM27 Match Engine Analyst
 
+## Focus review · FM27 PC 27.2.1+2536568 · Unity 6000.3.18f1-custom2
+
+- **VERIFIED · F3-U1/L3** Keep selected UI bindings, confirmed settings, archived model fields, replay observations and controlled outcomes distinct. The archive contains 11 entries for 27_1_0_47. Regular, obscured regular and open-goal regular have different stored coefficients. **UNKNOWN** runtime model selection, feature transforms, shot classification, probability conversion and OI precedence (GAP-13).
+- **HYPOTHESIS** In the shot log record pre-shot obstruction separately from a post-shot block. Log delivery height, cutback or cross direction, and target post independently. For 1v1s note goalkeeper position, angle, distance and pressure. Compare matched shots with the same shot type and context. Use xG per delivery alongside xG/Shot for crosses, including deliveries that produce zero shots and flagging sequences with missing xG.
+- **HYPOTHESIS** Treat short-run goals versus xG gaps as a finishing or goalkeeping variance candidate when comparable chance creation and prevention hold up. Recurring low-quality attempts or high-quality chances conceded from the same lane support a structural hypothesis. Audit replay, score state, opponent, penalties, set pieces and dismissals before a one-variable test. Report both hypotheses when both fit. [Earlier published evidence](../../references/game-mechanics/round-12-evidence.md)
+
 ## Round 12 · FM27 PC 27.2.1+2536568 · Unity 6000.3.18f1-custom2
 
 Report xG/Shot, xG per restart, shots per restart and missing xG counts. Use N/A for xG/Shot with zero eligible shots. Treat the free-kick model TOC entries as file evidence only (R12-T1). [Evidence and limits](../../references/game-mechanics/round-12-evidence.md)
@@ -46,14 +52,14 @@ Diagnose FM27 (`27.2.x`) match performance, separate Match Engine mechanics from
 3. Tactical context (block height, pressing intensity, squad condition/stamina).
 
 ## Step-by-Step Workflow
-1. **Enforce Proprietary Boundary**: Internal SI Match Engine loop formulas live inside native compiled code (`GameAssembly.dll` / native C++ plugin `game_plugin_impl.cpp`) — **not** readable C# (`SI.Match.dll` / `SI.MatchTypes.dll` expose enums/types only). Never invent exact match-loop attribute weights. **Do** cite verified `simatch.fmf` / `tables.fmf` data (`27_1_0_47` xG model w/ 11 shot types & 7 fixed-point regular coeffs, `qme_stat_relevant_attribute_data.jsb` 22 stat mappings, `qme_distribution_data.jsb` `3,307` rows [`poisson 1,956`, `normal 699`, 10-bin `binned 601`, `zero 51`], `oop_attributes_scoring.jsb` 39 OOP bitmasks, `weights.jsb` `v0`/`v1` AI picking weights [`TSF_POSITION_ABILITY_IN_ROLE`: First Team `80/110`, Reserves `70/110`; `TSF_PPMS=25/15`; runtime selector `UNKNOWN`], `player_ratings_data.jsb` `start_value=6700` [`6.70` inferred `÷1000`] / `y=27` `3.27.0`+`0.48.1` / asymmetric `expected_score_data` `1200`/`1100` upside vs `1000` neg / `Goals minus xG times 100 (only if negative) = 4` [native sign/clamping & `role_lookup_data` mapping `UNKNOWN`], `momentum_weightings_data.jsb` 48 rows, `styles.xml` `preferred_roles` = `18` legacy `TPRF_*` IDs `3..47` [NOT `FM.UI.InPossessionRole`], `jumping_reach.jsb` / `aerial_reach.jsb`) plus official patch notes (`VERIFIED`) and community tests (`EXPERIMENTAL` / `STRONGLY SUPPORTED`).
+1. **Match each claim to its evidence**: Cite the observed fields in simatch.fmf or tables.fmf, the build and the verification method. Runtime formulas and internal weights require independent evidence. Use official patch notes for announced changes and label community findings by evidence quality.
 2. **Check Sample Size First**:
    - `<10 matches`: High noise — do not declare a tactic "broken" on 3–5 games; diagnose structural symptoms as `HYPOTHESIS`.
    - `10–19 matches`: Directional `EXPERIMENTAL` signal only.
    - `≥20 matches`: Standard controlled comparison.
-3. Treat model coefficients as file observations. The conversion to probabilities is UNKNOWN. Compare shot location, obstruction and shot type. Separate momentum from shot quality.
-4. **Analyze Process Metrics & Data Hub**: Evaluate Data Hub visuals in **3–5 match blocks** (`STRONGLY SUPPORTED`): Shot Maps (high shots / low xG = low-block spam; low shots conceded / high xGA = exposed high line / cutbacks) and Passing Networks (zero thick lines to ST = isolated striker; single-flank clustering = predictable build-up). For live telemetry beyond default UI, note community tools like `FMMatchLens`. Run `py tools/tactical-analyzer\analyze_tactics.py --control <ctrl.csv> --variant <var.csv>` when CSVs are available. Compare `xGD/90`, `xG/Shot For`, `xG/Shot Against`, and `Late GA (70-90')`.
-5. **Separate Causation from Correlation**: Rule out finishing luck (Goals vs xG), red cards, set-piece spikes, fixture difficulty, and low Tactical Understanding before blaming the tactical shape.
+3. **Check metric coverage**: Pool xG/Shot as the sum of observed xG divided by the number of shots with observed xG. Report eligible attempts, missing xG and penalty scope. Use N/A when there are no eligible observed shots. Pool xGD/90 over matching minutes.
+4. **Inspect process and compare cohorts**: Use 3–5 matches to find patterns for testing. Inspect shot maps and passing networks alongside replay. Run the existing tactical-analyzer on compatible CSVs. Compare xGD/90, xG/Shot for and against, box shots faced and GA 70–90. Disclose CA tier, Tactical Effectiveness and sample size.
+5. **Test one change**: Match opponent, game state and manpower. Log whether the intervention changed the suspected mechanism and whether the pattern recurs. Use at least 20 matches per arm for standard tactic comparisons.
 
 ## Quality Checks
 - Never fabricate internal formulas or claim causation from sample size alone.

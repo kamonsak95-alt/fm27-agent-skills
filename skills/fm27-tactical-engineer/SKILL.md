@@ -8,6 +8,13 @@ description: >-
 
 # FM27 Tactical Engineer
 
+## Focus review · FM27 PC 27.2.1+2536568 · Unity 6000.3.18f1-custom2
+
+- **VERIFIED · F3-L1/L2** Audit three separate inputs: the IP/OOP role pairings, the stored Role/TI/PI/OI costs and component weights, and the training slot split. The stored Complexity weights are Team/Player/Opposition 60/30/10. The stored training split is 100 for one plan, 80/20 for two, and 80/10/10 for three. Actual learning and match effects for a particular squad are **UNKNOWN**.
+- **HYPOTHESIS** For 4-2-3-1 and 4-2-4, check all 11 players including the GK. For 4-4-1 after dismissal, account for all 10 including the GK, protect the central screen, and name the outlet. Identify the width provider, half-space user, stopper and cover, pressing and covering players, and rest defence in both phases. Test slot allocation with the primary tactic held fixed. Label a shape change that alters multiple roles or instructions as a whole-plan comparison.
+- **HYPOTHESIS** Use opponent OPPDA >20 and <12 as trial cohorts only, corroborated by block depth and where pressure starts in replay. Record provider, zones, time window and eligible actions. Leave 12–20 separate and use N/A for missing data or zero denominator. Against a confirmed low block, trial Work Ball Into Box (TI) or Shoot Less for one player (PI), measuring box entries, blocked attempts and xG/Shot. Against a confirmed high press, trial one build-up TI or one player's passing-risk PI, measuring defensive-third turnovers and first-line exits per build-up. Hold the other instructions and mentality fixed.
+- **UNKNOWN · GAP-13** Player versus position OI precedence and inheritance after a flank swap or substitution. Record both occupants and their IP/OOP positions. [Earlier published evidence](../../references/game-mechanics/round-12-evidence.md)
+
 ## Round 12 · FM27 PC 27.2.1+2536568 · Unity 6000.3.18f1-custom2
 
 Record opponent IP/OOP slots and both occupants before and after a swap. Treat player-versus-position OI precedence as UNKNOWN pending controlled observation (R12-L1). [Evidence and limits](../../references/game-mechanics/round-12-evidence.md)
@@ -64,8 +71,7 @@ Engineer, audit, and optimize Football Manager 27 (`27.2.x`) dual-phase tactics 
 - Explicit evidence tag (`HYPOTHESIS` until tested in-game).
 
 ## Common Mistakes
-- Copying FM24 max-intensity Gegenpress onto a newly promoted FM27 squad -> tanks Tactical Complexity and causes 60'+ stamina collapse.
-- Stacking 3+ OOP `Outlet` roles -> creates a 7v10 defensive block.
+- **HYPOTHESIS** Review condition and delayed recovery runs when a high press opens gaps. Check the number of covering players available when multiple OOP outlets stay high.
 - Evaluating a tactic on 3–5 matches of raw W/D/L instead of 20+ matches of `xGD/90`.
 
 ## Output Format
